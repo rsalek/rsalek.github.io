@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Hidden Cost of AI Agents | BiotechVision</title>
+  <meta name="description" content="Why a busier queue can make the same hardware do less work.">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-11-16-hidden-cost-of-ai-agents/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-11-16">16 November 2026</time> · Scheduling and resilience</p>
+<h1>The Hidden Cost of AI Agents</h1>
+<p class="pulse-deck">Why a busier queue can make the same hardware do less work.</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/adaptive-scheduling.svg" width="960" height="480" alt="A burst of incoming requests meets a scheduler that shifts capacity between prompting and generation, keeping more requests moving."></figure>
+<p>An agent doesn’t ask a model one question and leave. It returns after searching, running code or reading a file. A burst of returning agents can overload the stages that process their context while other hardware sits idle.</p>
+<h2>What changed</h2>
+<p><a href="https://arxiv.org/html/2611.12304v2#A3.T4">Evolving Infra</a> adapts how many accelerators process prompts versus generate answers and uses signals from agents to decide which cached context to keep. In the authors’ shifting-workload test, it served <strong>4.16 requests per second</strong> versus <strong>1.94</strong> for NVIDIA Dynamo. That’s 2.14× the throughput in that test, not a claim about every workload.</p>
+<h2>Why it matters</h2>
+<p>A short burst can have a surprisingly long tail. In a <a href="https://arxiv.org/abs/2611.13412">separate preprint</a>, cache reuse fell to around 10% and throughput stayed at roughly half the healthy run’s level after the burst ended. When more context has to be processed again, requests take longer and overlap more, crowding out still more cached context.</p>
+<h2>What I’d measure</h2>
+<p>Take a batch of scientific agents processing the same evidence set. Add a brief surge, then go back to normal traffic. Measure how long it takes to recover, and what you paid per task that actually passed review. Both studies are controlled research, not independent evidence of production savings.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

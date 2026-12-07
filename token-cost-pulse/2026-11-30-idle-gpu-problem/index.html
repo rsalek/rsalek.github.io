@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Idle GPU Problem | BiotechVision</title>
+  <meta name="description" content="What if the cheapest extra accelerator time is already sitting idle?">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-11-30-idle-gpu-problem/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-11-30">30 November 2026</time> · Pipeline scheduling</p>
+<h1>The Idle GPU Problem</h1>
+<p class="pulse-deck">What if the cheapest extra accelerator time is already sitting idle?</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/fewer-idle-slots.svg" width="960" height="480" alt="A two-panel comparison shows empty slots in a separately tuned GPU pipeline and more occupied slots when stages are scheduled together. The illustration is schematic, not benchmark data."></figure>
+<p>When an AI model is spread across several accelerators, one stage can be idle while it waits for the previous one. Tuning each stage separately may just move that gap elsewhere.</p>
+<h2>What changed</h2>
+<p><a href="https://arxiv.org/abs/2611.36722">Headway</a> jointly tunes where model layers sit, how large the prompt chunks are, how much text a smaller model drafts ahead of verification and how many requests to admit. On replayed coding-agent sessions it reported <strong>17.5% higher average token throughput</strong> when prompt processing and generation shared infrastructure, and <strong>19.2% higher</strong> when they ran separately. Each number uses its own comparison baseline.</p>
+<h2>Why it matters</h2>
+<p>This is a way to get more from the installed hardware, not proof that the cloud bill fell by the same percentage. And throughput is only one part of the job. <a href="https://arxiv.org/abs/2611.36851">Presage</a>, another study from the same week, looked at where an agent’s next steps should run based on the likely duration of the full workflow, not just the difficulty of the current prompt.</p>
+<h2>What I’d measure</h2>
+<p>Run a mixture of short checks and long evidence reviews at the same time. Count the jobs that pass the same review standard and finish within the same latency limit, per accelerator-hour. That tells you whether filling pipeline gaps made the whole service more useful.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
