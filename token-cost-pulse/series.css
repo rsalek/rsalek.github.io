@@ -22,3 +22,13 @@
 .pulse-feature{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(12px,3vw,30px);align-items:center}
 .pulse-cover{display:block;overflow:hidden;border:1px solid var(--line);border-radius:.55rem}
 @media(max-width:640px){.pulse-feature{grid-template-columns:1fr}}
+
+.pulse-month{border:1px solid var(--line);border-radius:.55rem;margin:0 0 .85rem;overflow:clip}
+.pulse-month summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:.7em;padding:.85rem 1rem;background:var(--soft);font-size:clamp(1.1rem,3.7vw,1.32rem);font-weight:700}
+.pulse-month summary::-webkit-details-marker{display:none}
+.pulse-month summary::before{content:"";width:.46em;height:.46em;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg);margin:0 .25em .1em 0;flex:none}
+.pulse-month[open] summary::before{transform:rotate(45deg);margin-bottom:.29em}
+.pulse-month summary:focus-visible{outline-offset:-5px}
+.pulse-month-count{margin-left:auto;color:var(--muted);font-size:.72em;font-weight:600;white-space:nowrap}
+.pulse-month-editions{padding:0 clamp(.7rem,3vw,1.15rem)}
+.pulse-month-editions .pulse-card:first-child{border-top:0}

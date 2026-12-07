@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One Agent, Different Chips | BiotechVision</title>
+  <meta name="description" content="Why put tool use, prompt processing and generation on the same hardware?">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-11-02-one-agent-different-chips/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-11-02">2 November 2026</time> · Heterogeneous inference</p>
+<h1>One Agent, Different Chips</h1>
+<p class="pulse-deck">Why put tool use, prompt processing and generation on the same hardware?</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/different-chips.svg" width="960" height="480" alt="An agent workflow is split into three stages: running tools on a CPU, processing prompts on a GPU, then generating text on a specialised accelerator. It is an illustration, not an Oracle deployment diagram."></figure>
+<p>An AI agent spends time running tools, reading context and generating text. These stages stress different parts of a computer. Giving each stage the right hardware sounds straightforward, until those stages have to pass data back and forth.</p>
+<h2>What changed</h2><p><a href="https://www.oracle.com/uk/news/announcement/ai-world-cerebras-and-oracle-team-up-to-bring-cerebras-ai-inference-to-oracle-cloud-infrastructure-2026-10-27/">Oracle and Cerebras announced</a> plans to offer Cerebras inference on Oracle Cloud Infrastructure in 2027. Separately, <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Oracle-Expand-NVIDIA-Vera-Rubin-to-Multi-Gigawatt-Scale-and-Bring-NVIDIA-Vera-CPU-to-Oracle-Cloud-Infrastructure/default.aspx">NVIDIA and Oracle announced</a> general availability of Vera CPUs and Vera Rubin NVL72 on OCI. One is planned availability; the other is an announced launch. Neither tells you the price of completing an agent’s job.</p>
+<h2>Why it matters</h2><p>Choosing the right chip is only half the problem. Moving less data can help too. The <a href="https://arxiv.org/abs/2610.36950">DCKV preprint</a> reports storing cached context tokens in over 55× fewer bytes than BF16 on Qwen3.5-2B, with up to 1.8 points lost on the evaluated long-context benchmarks at that setting. This is a storage result for one model, not 55× less GPU memory or cheaper inference in production.</p>
+<h2>What I’d measure</h2><p>Time a complete workflow, including tool calls, context transfers and final review. Compare it with a simpler single-platform setup at the same answer quality. Specialisation pays off only if the useful time saved exceeds the overhead of the handoffs.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
