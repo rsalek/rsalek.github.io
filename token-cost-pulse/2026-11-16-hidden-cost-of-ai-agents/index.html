@@ -40,7 +40,7 @@
 <p class="pulse-tag"><time datetime="2026-11-16">16 November 2026</time> · Scheduling and resilience</p>
 <h1>The Hidden Cost of AI Agents</h1>
 <p class="pulse-deck">Why a busier queue can make the same hardware do less work.</p>
-<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/adaptive-scheduling.svg" width="960" height="480" alt="A burst of incoming requests meets a scheduler that shifts capacity between prompting and generation, keeping more requests moving."></figure>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/same-gpus-shorter-queue.svg" width="960" height="480" alt="Before: six requests queue at prompt processing, which has two GPU slots. After: two GPUs shift from text generation to prompt processing, shortening the queue with the same six GPUs. Schematic, not benchmark data."></figure>
 <p>An agent doesn’t ask a model one question and leave. It returns after searching, running code or reading a file. A burst of returning agents can overload the stages that process their context while other hardware sits idle.</p>
 <h2>What changed</h2>
 <p><a href="https://arxiv.org/html/2611.12304v2#A3.T4">Evolving Infra</a> adapts how many accelerators process prompts versus generate answers and uses signals from agents to decide which cached context to keep. In the authors’ shifting-workload test, it served <strong>4.16 requests per second</strong> versus <strong>1.94</strong> for NVIDIA Dynamo. That’s 2.14× the throughput in that test, not a claim about every workload.</p>
