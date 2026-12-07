@@ -35,9 +35,15 @@
     </div>
   </header>
   <main id="content" class="frame pulse" tabindex="-1">
-<article class="pulse-article"><p><a href="/token-cost-pulse/">← All Token Cost Pulse editions</a></p><p class="pulse-tag"><time datetime="2026-12-07">7 December 2026</time> · Pricing and long context</p><h1>The 3-Cent Cache</h1><p class="pulse-deck">Amazon’s inference bet and the economics of fast AI agents</p><p><strong>Amazon’s published cache prices make context reuse measurable. Its faster preview hardware and a new compression study tell a different story about how far those savings can travel.</strong></p><p>When an agent makes several calls against the same long document, repeatedly processing the unchanged context can cost more than generating the answer. A key–value (KV) cache lets the model reuse part of that prior computation. Whether the customer actually saves money depends on the price of writing the cache and how often the prefix is read again.</p>
-<h2>What AWS is charging</h2>
-<p><a href="https://aws.amazon.com/products/ergo/pricing/">AWS lists standard Ergo rates</a> of $1 for fresh input, $3 for output, $1.25 for a 30-minute cache write and $0.03 for a cache read, all per million tokens on the Global Cross-Region tariff. Reading a cached prefix is 97% cheaper than processing it as fresh input; writing it is 25% dearer. Neither figure describes AWS’s cost to serve the request.</p>
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-12-07">7 December 2026</time> · Pricing and long context</p>
+<h1>The 3-Cent Cache</h1>
+<p class="pulse-deck">When an AI agent reads the same evidence ten times, how often should you pay for it?</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/cache-reuse.svg" width="960" height="480" alt="One document is written into a cache once. Three later requests reuse the stored context instead of processing the document again."></figure>
+<p>Imagine an agent checking the same technical file against ten different requirements. Most of the input is identical each time. A cache lets the model reuse work from the first request instead of processing those pages again.</p>
+<h2>What changed</h2>
+<p><a href="https://aws.amazon.com/products/ergo/pricing/">AWS’s standard Ergo tariff</a> lists $1 per million fresh input tokens, $1.25 for a 30-minute cache write and just $0.03 for a cache read. A read is 97% cheaper than fresh input. A write is 25% dearer, so the saving comes from reuse, not from turning caching on.</p>
 <section class="pulse-chart" id="cache-calculator" aria-labelledby="cache-heading">
   <h2 id="cache-heading">What reuse does to a ten-request bill</h2>
   <p>Each request has a 20,000-token reusable prefix, 2,000 fresh input tokens and 2,000 billable output tokens. A miss writes the prefix; a hit reads it.</p>
@@ -48,12 +54,10 @@
   </div>
   <p id="cache-assumptions">Without caching: $0.2800. With three hits: $0.2568; with nine: $0.1104. At two hits, caching still costs more. Based on standard Ergo listed prices, not total cost per task.</p>
 </section>
-<h2>Decode speed is not the same as task speed</h2>
-<p><a href="https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip">Trainium3SR</a> pairs Trainium prefill with an SRAM-based chip for generation. AWS reports up to 2,200 output tokens per second for <a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/">Ergo Turbo in limited preview</a>. Turbo has no published tariff in this edition; applying standard Ergo’s price to the preview speed would be misleading. Independent <a href="https://artificialanalysis.ai/models/amazon-ergo">Artificial Analysis</a> measures the standard model separately. For workflows with tools and review steps, time to first token, generated length and end-to-end completion time all matter.</p>
-<h2>SealKV: a smaller cache, with a workload-dependent payoff</h2>
-<p>The <a href="https://arxiv.org/abs/2612.02036">SealKV preprint</a> reports up to 3.44× peak decode throughput at 64K context with two-bit compression. The <a href="https://arxiv.org/html/2612.02036v1">end-to-end H200 results</a> show about 1.01–1.11× baseline throughput on 1K-token outputs, against 1.98–2.53× on 16K outputs. The large peak figure is not a general latency improvement. Check the quality trade-off and test with the output lengths and concurrency your users actually generate.</p>
-<h2>What I’d measure in a life-science workflow</h2>
-<p>For repeated scientific-document reviews, compare the bill per correctly reviewed document with and without cache reuse. Hold the evidence packet, acceptance criteria and latency target fixed. Count retries, tool costs and human review separately. A lower model bill is useful, but it is not a reason to relax evidence checks or assume that confidential documents are suitable for a given hosting region.</p>
+<h2>Why it matters</h2>
+<p>At nine hits in this example, the model bill drops from <strong>$0.2800 to $0.1104</strong>. At two, it still costs slightly more. The same distinction applies to performance: <a href="https://arxiv.org/html/2612.02036v1">SealKV’s research benchmark</a> found larger gains with long outputs than short ones. Neither result establishes a universal saving.</p>
+<h2>What I’d measure</h2>
+<p>For a scientific workflow, count <strong>cost per correctly reviewed document</strong>, not just cheaper tokens. Hold the evidence checks fixed and include retries and human review. That tells you whether the workflow got cheaper, or just one line on the bill.</p>
 </article>
   </main>
   <footer class="site-footer">

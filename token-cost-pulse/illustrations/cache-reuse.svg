@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+<title id="title">The 3-Cent Cache</title><desc id="desc">A document flows into a cache once, then the saved work is reused across later requests.</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#dcd4dd" stroke-opacity=".54" stroke-width="1"/></pattern></defs>
+<rect width="960" height="480" fill="#f1edf1"/><rect width="960" height="480" fill="url(#grid)"/>
+<rect x="34" y="34" width="892" height="412" rx="23" fill="#fcfbfa" fill-opacity=".8" stroke="#dcd4dd"/>
+<g fill="#6d3654" font-family="Barlow, Avenir Next, system-ui, sans-serif" font-weight="700" font-size="23" letter-spacing="1.5">
+<text x="85" y="105">01 / DOCUMENT</text><text x="403" y="105">02 / CACHE</text><text x="686" y="105">03 / REUSE</text></g>
+<g fill="none" stroke="#b88ea5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M252 233H378m-15-12 15 12-15 12"/>
+<path d="M579 233H639Q657 233 669 219L693 179Q705 165 722 165H759m-12-9 12 9-12 9"/>
+<path d="M579 233H759m-12-9 12 9-12 9"/>
+<path d="M639 233Q657 233 669 247L693 287Q705 301 722 301H759m-12-9 12 9-12 9"/>
+</g>
+<g stroke="#6d3654" stroke-width="3" stroke-linejoin="round">
+<path d="M120 153h68l31 31v132H120z" fill="#eadce4" transform="translate(12 8)"/>
+<path d="M100 146h73l31 31v134H100z" fill="#fcfbfa"/><path d="M173 146v31h31M121 204h63m-63 24h63m-63 24h42m-42 24h53" fill="none" stroke-linecap="round"/>
+<rect x="399" y="151" width="160" height="164" rx="23" fill="#6d3654"/>
+</g>
+<g fill="none" stroke="#fcfbfa" stroke-width="3.5">
+<ellipse cx="479" cy="204" rx="46" ry="14"/>
+<path d="M433 204v55c0 8 20 14 46 14s46-6 46-14v-55m-92 18c0 8 20 14 46 14s46-6 46-14m-92 18c0 8 20 14 46 14s46-6 46-14"/>
+</g>
+<g fill="#eadce4" stroke="#6d3654" stroke-width="2.5"><rect x="779" y="144" width="96" height="42" rx="13"/><rect x="779" y="212" width="96" height="42" rx="13"/><rect x="779" y="280" width="96" height="42" rx="13"/></g>
+<g stroke="#6d3654" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m816 164 7 7 15-15m-22 76 7 7 15-15m-22 76 7 7 15-15"/></g>
+<path d="M84 350H876" stroke="#dcd4dd"/>
+<text x="480" y="402" fill="#2d2231" font-family="Barlow, Avenir Next, system-ui, sans-serif" font-size="34" text-anchor="middle" font-weight="600">Write once. Read many times.</text>
+</svg>

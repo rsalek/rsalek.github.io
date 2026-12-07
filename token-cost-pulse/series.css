@@ -16,3 +16,9 @@
 #cache-controls:not([hidden]){display:grid;gap:.45rem}
 #cache-controls label,#cache-controls output{font-weight:700}
 #cache-hits{width:100%;accent-color:var(--accent);margin:.35em 0}
+
+.pulse-illustration{margin:1.3em 0;overflow:hidden;border:1px solid var(--line);border-radius:.6rem}
+.pulse-illustration img,.pulse-cover img{width:100%;height:auto;display:block}
+.pulse-feature{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(12px,3vw,30px);align-items:center}
+.pulse-cover{display:block;overflow:hidden;border:1px solid var(--line);border-radius:.55rem}
+@media(max-width:640px){.pulse-feature{grid-template-columns:1fr}}
