@@ -1,0 +1,18 @@
+.pulse{padding-block:clamp(30px,6vw,78px)}
+.pulse h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.02;margin:0 0 .25em;max-width:18ch}
+.pulse h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;margin:1.5em 0 .45em}
+.pulse p{max-width:68ch;margin:.65em 0 1em}
+.pulse-tag{color:var(--accent);font-size:.8em;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.pulse-deck{color:var(--muted);font-size:clamp(1.1rem,2.5vw,1.5rem)}
+.pulse-article{max-width:76ch}
+.pulse-card{padding:1rem 0 1.2rem;border-top:1px solid var(--line)}
+.pulse-card h3{margin:.22em 0;font-size:clamp(1.3rem,2.5vw,1.7rem)}
+.pulse-chart{background:var(--soft);padding:clamp(1rem,4vw,1.8rem);margin:1.65rem 0;border:1px solid var(--line);border-radius:.45rem}
+.pulse-chart ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.pulse-chart li{display:grid;grid-template-columns:minmax(7rem,10rem) minmax(1.5rem,1fr) auto;align-items:center;gap:.6rem}
+.pulse-track{height:.55rem;background:var(--line);border-radius:.5rem}
+.pulse-track span{display:block;height:100%;background:var(--accent);border-radius:inherit}
+.pulse-chart h2{margin-top:0}
+#cache-controls:not([hidden]){display:grid;gap:.45rem}
+#cache-controls label,#cache-controls output{font-weight:700}
+#cache-hits{width:100%;accent-color:var(--accent);margin:.35em 0}

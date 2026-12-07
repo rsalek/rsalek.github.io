@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The 3-Cent Cache: Amazon’s inference bet and the economics of fast AI agents | BiotechVision</title>
+  <meta name="description" content="Amazon’s published cache prices make context reuse measurable. Its faster preview hardware and a new compression study tell a different story about how far those savings can travel.">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-12-07-three-cent-cache/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article"><p><a href="/token-cost-pulse/">← All Token Cost Pulse editions</a></p><p class="pulse-tag"><time datetime="2026-12-07">7 December 2026</time> · Pricing and long context</p><h1>The 3-Cent Cache</h1><p class="pulse-deck">Amazon’s inference bet and the economics of fast AI agents</p><p><strong>Amazon’s published cache prices make context reuse measurable. Its faster preview hardware and a new compression study tell a different story about how far those savings can travel.</strong></p><p>When an agent makes several calls against the same long document, repeatedly processing the unchanged context can cost more than generating the answer. A key–value (KV) cache lets the model reuse part of that prior computation. Whether the customer actually saves money depends on the price of writing the cache and how often the prefix is read again.</p>
+<h2>What AWS is charging</h2>
+<p><a href="https://aws.amazon.com/products/ergo/pricing/">AWS lists standard Ergo rates</a> of $1 for fresh input, $3 for output, $1.25 for a 30-minute cache write and $0.03 for a cache read, all per million tokens on the Global Cross-Region tariff. Reading a cached prefix is 97% cheaper than processing it as fresh input; writing it is 25% dearer. Neither figure describes AWS’s cost to serve the request.</p>
+<section class="pulse-chart" id="cache-calculator" aria-labelledby="cache-heading">
+  <h2 id="cache-heading">What reuse does to a ten-request bill</h2>
+  <p>Each request has a 20,000-token reusable prefix, 2,000 fresh input tokens and 2,000 billable output tokens. A miss writes the prefix; a hit reads it.</p>
+  <div id="cache-controls" hidden>
+    <label for="cache-hits">Cache hits across ten requests: <span id="cache-count">9</span></label>
+    <input type="range" id="cache-hits" min="0" max="9" step="1" value="9" aria-describedby="cache-assumptions">
+    <output id="cache-total" for="cache-hits" aria-live="polite">With caching: $0.1104 (60.6% lower)</output>
+  </div>
+  <p id="cache-assumptions">Without caching: $0.2800. With three hits: $0.2568; with nine: $0.1104. At two hits, caching still costs more. Based on standard Ergo listed prices, not total cost per task.</p>
+</section>
+<h2>Decode speed is not the same as task speed</h2>
+<p><a href="https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip">Trainium3SR</a> pairs Trainium prefill with an SRAM-based chip for generation. AWS reports up to 2,200 output tokens per second for <a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/">Ergo Turbo in limited preview</a>. Turbo has no published tariff in this edition; applying standard Ergo’s price to the preview speed would be misleading. Independent <a href="https://artificialanalysis.ai/models/amazon-ergo">Artificial Analysis</a> measures the standard model separately. For workflows with tools and review steps, time to first token, generated length and end-to-end completion time all matter.</p>
+<h2>SealKV: a smaller cache, with a workload-dependent payoff</h2>
+<p>The <a href="https://arxiv.org/abs/2612.02036">SealKV preprint</a> reports up to 3.44× peak decode throughput at 64K context with two-bit compression. The <a href="https://arxiv.org/html/2612.02036v1">end-to-end H200 results</a> show about 1.01–1.11× baseline throughput on 1K-token outputs, against 1.98–2.53× on 16K outputs. The large peak figure is not a general latency improvement. Check the quality trade-off and test with the output lengths and concurrency your users actually generate.</p>
+<h2>What I’d measure in a life-science workflow</h2>
+<p>For repeated scientific-document reviews, compare the bill per correctly reviewed document with and without cache reuse. Hold the evidence packet, acceptance criteria and latency target fixed. Count retries, tool costs and human review separately. A lower model bill is useful, but it is not a reason to relax evidence checks or assume that confidential documents are suitable for a given hosting region.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+<script src="/token-cost-pulse/cache.js" defer></script>
+</body>
+</html>

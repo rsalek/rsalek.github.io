@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Idle GPU Problem: Why better scheduling could make AI agents cheaper | BiotechVision</title>
+  <meta name="description" content="Researchers are finding more usable capacity in existing hardware by changing how requests, drafts and experts are scheduled.">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-11-30-idle-gpu-problem/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article"><p><a href="/token-cost-pulse/">← All Token Cost Pulse editions</a></p><p class="pulse-tag"><time datetime="2026-11-30">30 November 2026</time> · Scheduling and workload design</p><h1>The Idle GPU Problem</h1><p class="pulse-deck">Why better scheduling could make AI agents cheaper</p><p><strong>Researchers are finding more usable capacity in existing hardware by changing how requests, drafts and experts are scheduled.</strong></p><p>An accelerator can sit idle while another part of the same inference pipeline is overloaded. Buying more hardware can mask that imbalance. Better scheduling aims to remove it, but the result depends on whether the next bottleneck is memory, networking or decoding.</p>
+<h2>Headway: coordinate the stages</h2>
+<p>The <a href="https://arxiv.org/abs/2611.36722">Headway preprint</a> tunes layer placement, the size of prompt chunks, speculative draft length and admission together. On replayed coding-agent sessions, it reports 17.5% higher average throughput when prompt processing and generation share infrastructure and 19.2% higher throughput when they run separately. These are gains over the corresponding baselines in the paper, not observed reductions in an inference bill.</p>
+<figure class="pulse-chart"><figcaption><strong>Headway: reported average throughput gains</strong><br>Bars start at zero and use a common 0–25% scale; each gain is relative to its own serving baseline.</figcaption><ul><li><span>Co-located</span><span class="pulse-track" aria-hidden="true"><span style="width:70%"></span></span><strong>+17.5%</strong></li><li><span>Disaggregated</span><span class="pulse-track" aria-hidden="true"><span style="width:76.8%"></span></span><strong>+19.2%</strong></li></ul></figure>
+<h2>Three ways to avoid wasted work</h2>
+<p><a href="https://arxiv.org/abs/2611.34010">AsymSpec</a> gives the draft model task-relevant examples, rather than assuming it should see exactly the same prompt as the verifier. <a href="https://arxiv.org/abs/2611.34615">PipeAxes</a> separates computation and transfer granularity so a long prompt need not stall a short interactive request. <a href="https://arxiv.org/abs/2611.33542">RankCast</a> distributes mixture-of-experts work to ease hot spots, with a measured quality trade-off. The improvements affect different phases and cannot be added up.</p>
+<h2>Schedule the workflow, not just the prompt</h2>
+<p><a href="https://arxiv.org/abs/2611.36851">Presage</a> considers the expected duration and dependencies of a workflow alongside cache and queue state. This distinction matters when a model call is only one step in an agent’s job. For a real workflow, compare correctly completed jobs per accelerator-hour under a common latency limit. A faster token rate is not necessarily more useful work.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

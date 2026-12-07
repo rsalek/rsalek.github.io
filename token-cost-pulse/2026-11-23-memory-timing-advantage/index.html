@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Memory Timing Advantage: Why agentic inference is outrunning raw GPU compute | BiotechVision</title>
+  <meta name="description" content="Independent capacity estimates and new cache research suggest that when an agent retrieves its working memory can matter as much as where that memory is stored.">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-11-23-memory-timing-advantage/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article"><p><a href="/token-cost-pulse/">← All Token Cost Pulse editions</a></p><p class="pulse-tag"><time datetime="2026-11-23">23 November 2026</time> · Memory and retrieval</p><h1>The Memory Timing Advantage</h1><p class="pulse-deck">Why agentic inference is outrunning raw GPU compute</p><p><strong>Independent capacity estimates and new cache research suggest that when an agent retrieves its working memory can matter as much as where that memory is stored.</strong></p><p>An agent often stops generating while it runs a search, a script or another tool. By the time it returns, its previous context may no longer be in fast GPU memory. Predicting that return gives a serving system a chance to reload the context before it becomes a bottleneck.</p>
+<h2>Capacity can grow faster than peak compute</h2>
+<p><a href="https://epoch.ai/data-insights/agentic-inference-capacity-growth">Epoch AI</a> estimates 4.58× growth in agentic inference capacity against 2.59× growth in peak compute over the year to Q2 2026. These are modelled capacity indices, not metered usage or measured reductions in costs.</p>
+<figure class="pulse-chart"><figcaption><strong>Capacity and compute, indexed to Q2 2025</strong><br>Bars start at zero and use a common 0–5× scale. Both indices were 1× in Q2 2025.</figcaption><ul><li><span>Inference capacity</span><span class="pulse-track" aria-hidden="true"><span style="width:91.6%"></span></span><strong>4.58×</strong></li><li><span>Peak compute</span><span class="pulse-track" aria-hidden="true"><span style="width:51.8%"></span></span><strong>2.59×</strong></li></ul></figure>
+<h2>Predict when the agent will need its context</h2>
+<p>The <a href="https://arxiv.org/abs/2611.25112">TripleKV preprint</a> prefetches cached attention blocks from SSD into host memory before a tool call finishes, without reserving scarce GPU memory for that prefetch. Against a vLLM baseline with comparable memory tiers, P95 time to first token fell by up to 49%; request throughput rose by up to 40% on one benchmark but was essentially unchanged on another. Those results are conditional on workload and hardware.</p>
+<h2>Smaller storage is not free</h2>
+<p><a href="https://nvidia.github.io/TensorRT-LLM/blogs/tech_blog/blog30_KV_Cache_Compression_in_TensorRT-LLM.html">NVIDIA’s TensorRT LLM implementation</a> compresses inactive cache pages and separately tests selective eviction. Its benchmarks show both a memory opportunity and a quality cost at aggressive cache budgets. Separately, <a href="https://artificialanalysis.ai/models/qwen4-max">Artificial Analysis’s Qwen4-Max results</a> illustrate how API cost per assessed task can decline through a different mechanism: a model generating fewer tokens to complete the work. The measures are not interchangeable.</p>
+<h2>The decision test</h2>
+<p>For a long-running evidence or analytical workflow, measure successful completion at a fixed quality threshold. Include cache misses, model switches, tool latency and analyst review. Better memory management can save time without requiring a faster chip, but savings only count if answers still pass the same checks.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
