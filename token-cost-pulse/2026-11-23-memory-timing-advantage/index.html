@@ -40,7 +40,7 @@
 <p class="pulse-tag"><time datetime="2026-11-23">23 November 2026</time> · Memory and retrieval</p>
 <h1>The Memory Timing Advantage</h1>
 <p class="pulse-deck">Can the agent’s memory be ready before its tool finishes?</p>
-<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/prefetch-before-return.svg" width="960" height="480" alt="While a tool runs, the system moves saved context from slower storage into host memory so it is ready when the agent returns."></figure>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-timing.svg" width="960" height="480" alt="While a tool runs, the system moves saved context from slower storage into host memory so it is ready when the agent returns."></figure>
 <p>An agent searching a paper or querying a data source pauses while the tool runs. Its saved context may be moved out of fast GPU memory in the meantime. If the system only retrieves that context when the tool returns, the agent waits twice.</p>
 <h2>What changed</h2>
 <p><a href="https://arxiv.org/abs/2611.25112">TripleKV</a> predicts when a tool is likely to finish and preloads the needed context from SSD into host memory. In the researchers’ tests, requests that had to wait for an SSD read fell from <strong>45–76% to under 10%</strong>. Time to first token at the 95th percentile fell by up to 49% against a vLLM baseline with comparable memory tiers.</p>

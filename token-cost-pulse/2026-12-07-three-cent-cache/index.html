@@ -40,7 +40,7 @@
 <p class="pulse-tag"><time datetime="2026-12-07">7 December 2026</time> · Pricing and long context</p>
 <h1>The 3-Cent Cache</h1>
 <p class="pulse-deck">When an AI agent reads the same evidence ten times, how often should you pay for it?</p>
-<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/cache-reuse.svg" width="960" height="480" alt="One document is written into a cache once. Three later requests reuse the stored context instead of processing the document again."></figure>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-cache.svg" width="960" height="480" alt="One document is written into a cache once. Three later requests reuse the stored context instead of processing the document again."></figure>
 <p>Imagine an agent checking the same technical file against ten different requirements. Most of the input is identical each time. A cache lets the model reuse work from the first request instead of processing those pages again.</p>
 <h2>What changed</h2>
 <p><a href="https://aws.amazon.com/products/ergo/pricing/">AWS’s standard Ergo tariff</a> lists $1 per million fresh input tokens, $1.25 for a 30-minute cache write and just $0.03 for a cache read. A read is 97% cheaper than fresh input. A write is 25% dearer, so the saving comes from reuse, not from turning caching on.</p>

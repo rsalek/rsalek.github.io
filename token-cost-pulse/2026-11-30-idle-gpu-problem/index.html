@@ -40,7 +40,7 @@
 <p class="pulse-tag"><time datetime="2026-11-30">30 November 2026</time> · Pipeline scheduling</p>
 <h1>The Idle GPU Problem</h1>
 <p class="pulse-deck">What if the cheapest extra accelerator time is already sitting idle?</p>
-<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/fewer-idle-slots.svg" width="960" height="480" alt="A two-panel comparison shows empty slots in a separately tuned GPU pipeline and more occupied slots when stages are scheduled together. The illustration is schematic, not benchmark data."></figure>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-idle.svg" width="960" height="480" alt="A two-panel comparison shows empty slots in a separately tuned GPU pipeline and more occupied slots when stages are scheduled together. The illustration is schematic, not benchmark data."></figure>
 <p>When an AI model is spread across several accelerators, one stage can be idle while it waits for the previous one. Tuning each stage separately may just move that gap elsewhere.</p>
 <h2>What changed</h2>
 <p><a href="https://arxiv.org/abs/2611.36722">Headway</a> jointly tunes where model layers sit, how large the prompt chunks are, how much text a smaller model drafts ahead of verification and how many requests to admit. On replayed coding-agent sessions it reported <strong>17.5% higher average token throughput</strong> when prompt processing and generation shared infrastructure, and <strong>19.2% higher</strong> when they ran separately. Each number uses its own comparison baseline.</p>
