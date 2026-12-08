@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Should an Agent Forget? | BiotechVision</title>
+  <meta name="description" content="A smaller cache can help an agent finish more tasks, but what if it drops the wrong detail?">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-09-28-what-should-an-agent-forget/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-09-28">28 September 2026</time> · Agent memory</p>
+<h1>What Should an Agent Forget?</h1>
+<p class="pulse-deck">A smaller cache can help an agent finish more tasks, but what if it drops the wrong detail?</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-actkv.svg" width="960" height="480" alt="The ActKV preprint reports peak cache memory of about 26 per cent of the full-cache baseline."></figure>
+<p>An evidence-review agent might search several papers before it returns to a crucial exclusion criterion. While it works, the model stores intermediate calculations from earlier tokens in a key–value cache. Keeping all of that state uses memory; discarding the wrong part can make the agent take a bad next step.</p>
+<h2>What changed</h2><p>In the <a href="https://arxiv.org/html/2609.31395v1">ActKV preprint</a>, posted on 25 September, the researchers decide which cached entries to keep by how useful they are likely to be for the agent’s next actions. The method can give the agent more cache space when model confidence falls. Across the long-trace tests, ActKV used about <strong>26% of the full cache’s peak memory</strong> while retaining about <strong>98.5% of its accuracy</strong>. That’s relative to the full-cache baseline, not 98.5% absolute accuracy.</p>
+<h2>Why it matters</h2><p>In a separate throughput test on one RTX PRO 6000, the authors reported <strong>3.58× the task throughput</strong> of the full-cache setup. All 1,500 tasks were submitted at once in each benchmark run. That’s an offline stress test, not what a live queue or cloud bill will necessarily look like. A <a href="https://arxiv.org/abs/2609.30854">separate analysis of the memory bottleneck</a> helps explain why: the gain from a smaller cache depends on whether cache traffic is what slows the system down.</p>
+<h2>What I’d measure</h2><p>Replay a fixed batch of long and short evidence reviews with the full and compressed caches. Seed a few cases where an early eligibility rule or source citation matters late in the task. Compare correct reviews per GPU-hour and tail latency, but flag any increase in missed exclusions or unsupported citations. The memory saving is useful only if the right evidence survives.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

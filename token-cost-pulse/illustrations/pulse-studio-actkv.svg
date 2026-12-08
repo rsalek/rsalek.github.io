@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-labelledby="title desc">
+<title id="title">Keep what the next step needs.</title><desc id="desc">In the authors’ tests, the full cache uses 100 per cent of the peak memory baseline; ActKV uses about 26 per cent.</desc>
+<defs><radialGradient id="bg" r=".77"><stop stop-color="#3b2838"/><stop offset="1" stop-color="#241b27"/></radialGradient><linearGradient id="plum" x2="0" y2="1"><stop stop-color="#78405f"/><stop offset="1" stop-color="#502e49"/></linearGradient></defs>
+<rect width="960" height="480" fill="url(#bg)"/>
+<g font-family="Georgia, 'DejaVu Serif', serif" fill="#fcf5f8" font-size="34">
+<text x="480" y="111" fill="#e7c5d9" text-anchor="middle">Peak cache memory · ActKV preprint</text>
+<text x="86" y="183">Full cache</text><rect x="285" y="147" width="468" height="52" rx="16" stroke="#ba88a4" stroke-width="3" fill="url(#plum)"/><text x="775" y="184">100%</text>
+<text x="86" y="269">ActKV</text><rect x="285" y="233" width="468" height="52" rx="16" stroke="#805773" stroke-width="3" stroke-dasharray="7 9" fill="none"/><rect x="285" y="233" width="121.68" height="52" rx="16" stroke="#e0a5c4" stroke-width="3" fill="url(#plum)"/><text x="426" y="269">≈26%</text>
+<text x="480" y="404" text-anchor="middle" font-size="47">Keep what the next step needs.</text></g></svg>
