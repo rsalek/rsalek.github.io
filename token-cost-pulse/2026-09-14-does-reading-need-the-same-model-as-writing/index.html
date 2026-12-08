@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Does Reading Need the Same Model as Writing? | BiotechVision</title>
+  <meta name="description" content="DeepSeek V4.1-Flash does less active computation when it reads. Long scientific prompts are a good test of whether that pays off.">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-09-14-does-reading-need-the-same-model-as-writing/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-09-14">14 September 2026</time> · Model architecture</p>
+<h1>Does Reading Need the Same Model as Writing?</h1>
+<p class="pulse-deck">DeepSeek V4.1-Flash does less active computation when it reads. Long scientific prompts are a good test of whether that pays off.</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-reading-and-writing.svg" width="960" height="480" alt="DeepSeek reports 8 billion active parameters per input token and 16 billion per output token."></figure>
+<p>A research agent might read a long dossier to write a short answer. Every time fresh evidence enters the prompt, the model has more material to process. What if reading that material didn’t have to use as much of the model as writing the answer?</p>
+<h2>What changed</h2><p><a href="https://deepseek.com/en/news/deepseek-v4-1-flash/">DeepSeek released V4.1-Flash on 10 September.</a> It reports 8 billion active parameters per token during prefill, when the model processes the input, and 16 billion during decoding, when it generates output. The full model has 552 billion backbone parameters. <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">In its model card</a>, DeepSeek puts the global key–value cache footprint at roughly a quarter of V4-Flash’s. These are architecture figures and a comparison with an earlier model, not end-to-end speed or cost measurements.</p>
+<h2>Why it matters</h2><p>For a dossier-heavy workflow, there are two separate questions: how much work it takes to process fresh evidence, and how much memory it takes to keep the resulting state available. Both can matter, but neither parameter counts nor cache size tells you how many output tokens, retries or manual corrections the model will need. Nor does an API rate tell you how much hardware you would need to host the full model yourself.</p>
+<h2>What I’d measure</h2><p>Take the same question and attach progressively longer evidence packs. Compare models on uncached input, output length, time to first token and total billed cost. Ask a reviewer to score citations and missed findings against a fixed answer key. Compare cost per review that passes; a cheaper first pass is no saving if someone has to redo it.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

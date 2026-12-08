@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send the Request Where the Work Is | BiotechVision</title>
+  <meta name="description" content="The least busy server isn’t always the quickest if another one has already read the prompt.">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-09-21-send-the-request-where-the-work-is/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-09-21">21 September 2026</time> · Cache-aware routing</p>
+<h1>Send the Request Where the Work Is</h1>
+<p class="pulse-deck">The least busy server isn’t always the quickest if another one has already read the prompt.</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-cache-aware-routing.svg" width="960" height="480" alt="A common protocol is routed to a server with its prefix cached, avoiding a rebuild before the next turn."></figure>
+<p>Suppose an evidence-review team submits a rush of requests that all start with the same long protocol. A round-robin router spreads them across servers in turn. That looks fair, but a server without the cached protocol may have to process it again. A server with the right cache might finish sooner, even if it already has work queued.</p>
+<h2>What changed</h2><p><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-inference-gateway/">AWS introduced SageMaker HyperPod Inference Gateway on 18 September.</a> It looks at signals such as shared prompt prefixes, cache utilisation and queue depth when it decides where to send a request. In one AWS-run Qwen3-32B test on a mixed fleet, throughput rose 50% against Kubernetes round-robin and the time to first token at the 99th percentile fell 97%. On a uniform fleet under steady traffic, AWS found comparable performance with either approach.</p>
+<h2>Why it matters</h2><p>The useful distinction is between a busy server and a server that has already done part of the job. Reusing the calculations for a common prefix can save work, but sending everything to the same place can create a queue. The headline result comes from one vendor test, not a prediction of lower bills for every cluster. In the shared-prefix test, for example, tail latency improved without a comparable rise in throughput.</p>
+<h2>What I’d measure</h2><p>Replay a burst of evidence-review requests, half starting from the same protocol and half using different ones. Compare round-robin with cache-aware routing on the same fleet, recording cache hits, time to first token at the 95th percentile, completed reviews per GPU-hour and review accuracy. Check whether requests without a cached prefix wait longer.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
