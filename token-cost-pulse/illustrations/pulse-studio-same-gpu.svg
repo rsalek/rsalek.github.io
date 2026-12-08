@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+<title id="title">Same GPUs. More output.</title><desc id="desc">Two bars show a baseline of one and up to 2.3 times the output throughput per GPU in one H200 benchmark.</desc>
+<defs><radialGradient id="bg" cx=".52" cy=".46" r=".77"><stop stop-color="#3b2838"/><stop offset="1" stop-color="#241b27"/></radialGradient><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#703858"/><stop offset="1" stop-color="#502e49"/></linearGradient><marker id="arrow" orient="auto" refX="8" refY="5" markerWidth="10" markerHeight="10" viewBox="0 0 10 10"><path d="M2 1 L8 5 L2 9" fill="none" stroke="#e0a5c4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="960" height="480" fill="url(#bg)"/>
+<g font-family="Georgia, 'DejaVu Serif', serif">
+<text x="483" y="107" font-size="31" text-anchor="middle" fill="#e7c5d9">Output throughput per GPU · H200 benchmark</text><text x="110" y="186" font-size="33" text-anchor="start" fill="#fcf5f8">Baseline</text><rect x="319" y="151" width="176" height="48" rx="15" fill="url(#fill)" stroke="#e0a5c4" stroke-width="3"/><text x="510" y="186" font-size="33" text-anchor="start" fill="#fcf5f8">1×</text><text x="110" y="276" font-size="33" text-anchor="start" fill="#fcf5f8">Optimised</text><rect x="319" y="241" width="405" height="48" rx="15" fill="url(#fill)" stroke="#e0a5c4" stroke-width="3"/><text x="739" y="276" font-size="33" text-anchor="start" fill="#fcf5f8">up to 2.3×</text>
+<text x="480" y="402" font-size="46" text-anchor="middle" fill="#fcf5f8">Same GPUs. More output.</text>
+</g></svg>

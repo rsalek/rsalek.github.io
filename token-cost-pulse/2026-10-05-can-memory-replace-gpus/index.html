@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can Memory Replace GPUs? | BiotechVision</title>
+  <meta name="description" content="When an AI agent revisits a long prompt, could shared memory let you run fewer GPUs?">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-10-05-can-memory-replace-gpus/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-10-05">5 October 2026</time> · Memory and capacity</p>
+<h1>Can Memory Replace GPUs?</h1>
+<p class="pulse-deck">When an AI agent revisits a long prompt, could shared memory let you run fewer GPUs?</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-fewer-gpus.svg" width="960" height="480" alt="AMD’s tested layout changed from eight prompt GPUs and eight generation GPUs to four prompt GPUs and eight generation GPUs with pooled host memory."></figure>
+<p>Imagine a research agent that keeps returning to the same long bundle of papers. After each tool call, the server must find the model’s saved attention state or rebuild it. If that state is duplicated or pushed out of GPU memory, the machine spends time processing material it has already seen.</p>
+<h2>What changed</h2><p>In <a href="https://www.amd.com/en/developer/resources/technical-articles/2026/mori-umbp-empowers-amd-instinct-gpus.html">AMD’s MoRI UMBP tests with SGLang</a>, workers could share and deduplicate that state in host DRAM. On the same 16-MI355X setup, turning on the new path raised throughput per GPU by <strong>8.3%</strong> and cut 90th-percentile time to first token by <strong>35%</strong> at concurrency 256. A separate, lower-concurrency comparison used four GPUs for prompt processing instead of eight, while keeping eight for generation: 12 GPUs rather than 16.</p>
+<h2>Why it matters</h2><p>Those are two different comparisons. The first measures a software and data-path change on the same GPU allocation. The second also changes the layout of the serving system. It suggests that, when saved state is what sets the size of the prompt-processing pool, shared memory can reduce the number of GPUs needed. It doesn’t establish a 25% saving on infrastructure: the host memory, network and workload mix still matter. Nor does lower latency on a repeated-prefix test guarantee lower latency when most requests are new.</p>
+<h2>What I’d measure</h2><p>Replay the same multi-turn evidence workload with the pool off and on, first holding hardware constant. Record how often saved state is reused, how long tail requests wait and how much host memory is occupied. Only then try a smaller GPU allocation and compare correctly completed jobs per hour at the same latency target. The smaller setup wins only if it still meets that target when the cache is less helpful.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teach the Agent Once | BiotechVision</title>
+  <meta name="description" content="Can a reusable rule cost less than letting an agent make the same mistake again?">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-10-12-teach-the-agent-once/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-10-12">12 October 2026</time> · Agent reliability</p>
+<h1>Teach the Agent Once</h1>
+<p class="pulse-deck">Can a reusable rule cost less than letting an agent make the same mistake again?</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-tested-rule.svg" width="960" height="480" alt="A failed practice task suggests a rule. The rule is saved only after repeated successful trials."></figure>
+<p>An agent can burn through a surprising number of calls rediscovering a simple rule: which field takes an identifier, what a tool returns, or when a result needs a second check. Faster token generation doesn’t remove that waste. What if the agent practised once and kept only the lessons that survived a retry?</p>
+<h2>What changed</h2><p>In the 6 October <a href="https://arxiv.org/html/2610.08048v1">Daedalus preprint</a>, one agent generates practice tasks and another attempts them. A failure can produce a suggested rule. The system retains it only after repeated successful attempts with that rule in context. On AppWorld, mean task success rose from <strong>44.3% to 60.2%</strong> against the no-memory baseline, while reported inference cost was $3.20 per evaluation run in both cases. This was a research benchmark, not a live deployment.</p>
+<h2>Why it matters</h2><p>For equally sized runs at equal inference spend, that change works out to about <strong>26% less inference spend per successful task</strong>. But the figure excludes building the rule bank. The study also kept the bank frozen at test time, so it doesn’t show how much it costs to keep rules accurate when a tool, form or data source changes. A stale rule can be worse than no rule.</p>
+<h2>What I’d measure</h2><p>For a technical-file review agent, start with one repeated task such as checking whether a cited document supports a requirement. Compare the same model on held-out files with and without a small bank of tested rules. Count unsupported claims and reviewer corrections as failures, and track the cost of creating and updating the rules separately. You want to know how many correctly completed reviews it takes to pay back the practice.</p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
