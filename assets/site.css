@@ -225,3 +225,20 @@ p { margin: 0; }
 @media (max-width: 720px) {
   .error-page { grid-template-columns: 1fr; }
 }
+
+/* Optional Cloudflare Web Analytics */
+.analytics-prompt {
+  position: fixed; z-index: 20; inset-inline-end: 1rem; inset-block-end: 1rem;
+  width: min(26rem, calc(100% - 2rem)); padding: .8rem 1rem;
+  background: var(--paper); color: var(--ink); border: 1px solid var(--accent);
+  border-radius: .55rem; box-shadow: 0 .35rem 1.25rem #20162732;
+  font-size: 1rem; line-height: 1.4;
+}
+.analytics-prompt h2,.analytics-prompt p { margin: 0 0 .45rem; }
+.analytics-prompt h2 { font-size: 1.1rem; }
+.analytics-actions { display: flex; gap: .45rem; flex-wrap: wrap; }
+.analytics-actions button {
+  padding: .4rem .65rem; border: 1px solid var(--accent); border-radius: .3rem;
+  background: var(--soft); color: var(--ink); font: inherit; cursor: pointer;
+}
+.analytics-status:empty { display: none; }
