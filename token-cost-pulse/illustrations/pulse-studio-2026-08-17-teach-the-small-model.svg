@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="504" height="252" preserveAspectRatio="xMinYMin meet" viewBox="0 0 504 252" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="A failed small-model attempt becomes a checked teaching example. A verifier checks the next attempt and sends failed cases to a stronger model.">
+	<title>Learn from failures. Keep the fallback.</title>
+	<desc>A failed small-model attempt becomes a checked teaching example. A verifier checks the next attempt and sends failed cases to a stronger model.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="504" height="252"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-252)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="504" height="252" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,7%,16%); fill-rule: evenodd;"/>
+			<rect x="25" y="101" width="138" height="85" rx="5" ry="5" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<text x="45.459999999999994" y="113" style="font-family: Times-Bold; font-size: 15px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,226) scale(1,-1)">Replay failures</text>
+			<path d="M 86,142 L 102,158 Z" style="stroke: rgb(89%,72%,86%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 86,158 L 102,142 Z" style="stroke: rgb(89%,72%,86%); stroke-linecap: butt; stroke-width: 3;"/>
+			<rect x="183" y="101" width="138" height="85" rx="5" ry="5" style="stroke: rgb(89%,72%,86%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(34%,20%,34%); fill-rule: evenodd;"/>
+			<text x="199.0875" y="113" style="font-family: Times-Bold; font-size: 15px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,226) scale(1,-1)">Teach the model</text>
+			<path d="M 238,157 L 267,157 Z" style="stroke: rgb(100%,94%,85%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 238,149 L 262,149 Z" style="stroke: rgb(100%,94%,85%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 238,141 L 255,141 Z" style="stroke: rgb(100%,94%,85%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="341" y="101" width="138" height="85" rx="5" ry="5" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<text x="357.5075" y="113" style="font-family: Times-Bold; font-size: 15px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,226) scale(1,-1)">Check the result</text>
+			<path d="M 404,151 L 409,147 Z" style="stroke: rgb(100%,94%,85%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 409,147 L 417,156 Z" style="stroke: rgb(100%,94%,85%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 165,143 L 175,143 Z" style="stroke: rgb(72%,54%,67%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="182 143, 174 147, 174 139" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<path d="M 323,143 L 333,143 Z" style="stroke: rgb(72%,54%,67%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="340 143, 332 147, 332 139" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<path d="M 410,100 L 410,83 Z" style="stroke: rgb(72%,54%,67%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 410,83 L 337,83 Z" style="stroke: rgb(72%,54%,67%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="168.777" y="78" style="font-family: Times-Bold; font-size: 14px;fill: rgb(89%,72%,86%); stroke:none;" transform="translate(0,156) scale(1,-1)">Fallback if the check fails</text>
+			<path d="M 28,61 L 476,61 Z" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="60.03049999999999" y="28" style="font-family: Times-Bold; font-size: 23px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,56) scale(1,-1)">Learn from failures. Keep the fallback.</text>
+		</g>
+	</g>
+</svg>

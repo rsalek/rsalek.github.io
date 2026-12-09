@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="504" height="252" preserveAspectRatio="xMinYMin meet" viewBox="0 0 504 252" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Two GPU timelines compare unused gaps on dedicated GPUs with shared GPU slots used by the other agent while a tool runs.">
+	<title>Let another agent use the idle slot.</title>
+	<desc>Two GPU timelines compare unused gaps on dedicated GPUs with shared GPU slots used by the other agent while a tool runs.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="504" height="252"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-252)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="504" height="252" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,7%,16%); fill-rule: evenodd;"/>
+			<text x="68.757" y="190" style="font-family: Times-Bold; font-size: 18px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,380) scale(1,-1)">Dedicated GPUs</text>
+			<rect x="32" y="145" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(89%,72%,86%); fill-rule: evenodd;"/>
+			<text x="44.668" y="151" style="font-family: Times-Bold; font-size: 12px;fill: rgb(13%,9%,16%); stroke:none;" transform="translate(0,302) scale(1,-1)">A</text>
+			<rect x="72" y="145" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<rect x="112" y="145" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<rect x="152" y="145" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(89%,72%,86%); fill-rule: evenodd;"/>
+			<text x="164.668" y="151" style="font-family: Times-Bold; font-size: 12px;fill: rgb(13%,9%,16%); stroke:none;" transform="translate(0,302) scale(1,-1)">A</text>
+			<rect x="192" y="145" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<rect x="32" y="109" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<rect x="72" y="109" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<text x="84.998" y="115" style="font-family: Times-Bold; font-size: 12px;fill: rgb(13%,9%,16%); stroke:none;" transform="translate(0,230) scale(1,-1)">B</text>
+			<rect x="112" y="109" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<text x="124.998" y="115" style="font-family: Times-Bold; font-size: 12px;fill: rgb(13%,9%,16%); stroke:none;" transform="translate(0,230) scale(1,-1)">B</text>
+			<rect x="152" y="109" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<rect x="192" y="109" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<text x="204.998" y="115" style="font-family: Times-Bold; font-size: 12px;fill: rgb(13%,9%,16%); stroke:none;" transform="translate(0,230) scale(1,-1)">B</text>
+			<text x="56.74199999999999" y="86" style="font-family: Times-Bold; font-size: 12px;fill: rgb(89%,72%,86%); stroke:none;" transform="translate(0,172) scale(1,-1)">A / B = agent using the GPU</text>
+			<text x="323.247" y="190" style="font-family: Times-Bold; font-size: 18px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,380) scale(1,-1)">Shared GPU</text>
+			<rect x="272" y="145" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(89%,72%,86%); fill-rule: evenodd;"/>
+			<text x="284.668" y="151" style="font-family: Times-Bold; font-size: 12px;fill: rgb(13%,9%,16%); stroke:none;" transform="translate(0,302) scale(1,-1)">A</text>
+			<rect x="312" y="145" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<text x="324.998" y="151" style="font-family: Times-Bold; font-size: 12px;fill: rgb(13%,9%,16%); stroke:none;" transform="translate(0,302) scale(1,-1)">B</text>
+			<rect x="352" y="145" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<text x="364.998" y="151" style="font-family: Times-Bold; font-size: 12px;fill: rgb(13%,9%,16%); stroke:none;" transform="translate(0,302) scale(1,-1)">B</text>
+			<rect x="392" y="145" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(89%,72%,86%); fill-rule: evenodd;"/>
+			<text x="404.668" y="151" style="font-family: Times-Bold; font-size: 12px;fill: rgb(13%,9%,16%); stroke:none;" transform="translate(0,302) scale(1,-1)">A</text>
+			<rect x="432" y="145" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<text x="444.998" y="151" style="font-family: Times-Bold; font-size: 12px;fill: rgb(13%,9%,16%); stroke:none;" transform="translate(0,302) scale(1,-1)">B</text>
+			<rect x="272" y="109" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<rect x="312" y="109" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<rect x="352" y="109" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<rect x="392" y="109" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<rect x="432" y="109" width="34" height="23" rx="3" ry="3" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<text x="296.74199999999996" y="86" style="font-family: Times-Bold; font-size: 12px;fill: rgb(89%,72%,86%); stroke:none;" transform="translate(0,172) scale(1,-1)">A / B = agent using the GPU</text>
+			<path d="M 250,101 L 250,196 Z" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 28,61 L 476,61 Z" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="83.66300000000001" y="28" style="font-family: Times-Bold; font-size: 23px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,56) scale(1,-1)">Let another agent use the idle slot.</text>
+		</g>
+	</g>
+</svg>

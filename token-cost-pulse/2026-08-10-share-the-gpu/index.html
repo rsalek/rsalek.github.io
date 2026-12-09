@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Share the GPU While the Agent Waits | BiotechVision</title>
+  <meta name="description" content="An agent can be busy while its GPU sits idle. Agora tests what happens when other agents use that spare capacity.">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-08-10-share-the-gpu/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-08-10">10 August 2026</time> · Agent Scheduling</p>
+<h1>Share the GPU While the Agent Waits</h1>
+<p class="pulse-deck">An agent can be busy while its GPU sits idle. Agora tests what happens when other agents use that spare capacity.</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-2026-08-10-share-the-gpu.svg" width="504" height="252" alt="Two GPU timelines compare unused gaps on dedicated GPUs with shared GPU slots used by the other agent while a tool runs."></figure>
+<h2>What changed</h2><p>The researchers behind <a href="https://arxiv.org/html/2608.04458v1">Architectural Implications of Agentic AI Workflows</a> studied how agents alternate between model calls, tools and coordination. They used those observations to build Agora, a prototype that can move inactive agent state to host memory and bring it back before the next model call. That lets other agents use the GPU while the first one is waiting on a tool.</p>
+<h2>Why it matters</h2><p>In the paper’s high-load Owl test, Agora used roughly one-third fewer GPUs and completed 22% more tasks per hour than the dedicated-GPU baseline. Those figures imply about 45% fewer allocated GPU-hours per completed task in that test: divide the remaining GPU share, about two-thirds, by 1.22. That calculation leaves out CPU, memory, networking and other costs. It was not a production saving. The useful counterexample is CORAL: reclaiming half the GPUs cut tasks per hour by 55% and made the slowest tasks much slower. Sharing hardware works only when the agents leave gaps that the scheduler can actually fill.</p>
+<h2>What I’d measure</h2><p>Replay a batch of research agents that alternate between document retrieval and synthesis. Keep the model and output checks fixed. Measure completed tasks per GPU-hour, how often the GPU waits for a tool, and how long the slowest runs take. Repeat with more simultaneous sessions and longer documents. If extra sharing makes accepted results arrive later, or if moving state keeps the GPU waiting, reduce how much capacity you reclaim.</p>
+<p><a href="https://arxiv.org/html/2608.04458v1">Agora preprint · Table III and Section V-A</a></p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p>© 2026 BiotechVision.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

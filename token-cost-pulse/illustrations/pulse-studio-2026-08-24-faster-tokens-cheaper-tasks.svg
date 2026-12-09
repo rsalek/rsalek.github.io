@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="504" height="252" preserveAspectRatio="xMinYMin meet" viewBox="0 0 504 252" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Three stages of an agent run: prompt processing, token generation and tool execution. Token generation is highlighted as the stage accelerated by the specialised chip.">
+	<title>Speed up the step that takes the time.</title>
+	<desc>Three stages of an agent run: prompt processing, token generation and tool execution. Token generation is highlighted as the stage accelerated by the specialised chip.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="504" height="252"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-252)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="504" height="252" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(12%,7%,16%); fill-rule: evenodd;"/>
+			<rect x="25" y="93" width="138" height="94" rx="5" ry="5" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<text x="39.4225" y="108" style="font-family: Times-Bold; font-size: 15px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,216) scale(1,-1)">Read the prompt</text>
+			<rect x="52" y="140" width="14" height="18" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<rect x="75" y="140" width="14" height="18" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<rect x="98" y="140" width="14" height="18" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<rect x="121" y="140" width="14" height="18" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<rect x="183" y="93" width="138" height="94" rx="5" ry="5" style="stroke: rgb(89%,72%,86%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(34%,20%,34%); fill-rule: evenodd;"/>
+			<text x="199.7175" y="108" style="font-family: Times-Bold; font-size: 15px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,216) scale(1,-1)">Generate tokens</text>
+			<rect x="210" y="140" width="14" height="26" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(89%,72%,86%); fill-rule: evenodd;"/>
+			<rect x="233" y="140" width="14" height="26" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(89%,72%,86%); fill-rule: evenodd;"/>
+			<rect x="256" y="140" width="14" height="26" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(89%,72%,86%); fill-rule: evenodd;"/>
+			<rect x="279" y="140" width="14" height="26" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(89%,72%,86%); fill-rule: evenodd;"/>
+			<rect x="341" y="93" width="138" height="94" rx="5" ry="5" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(27%,16%,27%); fill-rule: evenodd;"/>
+			<text x="370.415" y="108" style="font-family: Times-Bold; font-size: 15px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,216) scale(1,-1)">Run the tool</text>
+			<rect x="368" y="140" width="14" height="18" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<rect x="391" y="140" width="14" height="18" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<rect x="414" y="140" width="14" height="18" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<rect x="437" y="140" width="14" height="18" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<path d="M 165,141 L 175,141 Z" style="stroke: rgb(72%,54%,67%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="182 141, 174 145, 174 137" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<path d="M 323,141 L 333,141 Z" style="stroke: rgb(72%,54%,67%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="340 141, 332 145, 332 137" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,54%,67%); fill-rule: evenodd;"/>
+			<path d="M 28,61 L 476,61 Z" style="stroke: rgb(41%,25%,38%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="69.28800000000001" y="28" style="font-family: Times-Bold; font-size: 23px;fill: rgb(100%,94%,85%); stroke:none;" transform="translate(0,56) scale(1,-1)">Speed up the step that takes the time.</text>
+		</g>
+	</g>
+</svg>
