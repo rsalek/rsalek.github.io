@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neuralese: When AI Agents Stop Communicating in Words | BiotechVision</title>
+  <meta name="description" content="How latent-space communication could change agentic AI efficiency and token economics.">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/token-cost-pulse/2026-12-09-neuralese/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
+      <nav aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/contact.html" class="contact-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse" tabindex="-1">
+<article class="pulse-article">
+<p><a href="/token-cost-pulse/">← Token Cost Pulse</a></p>
+<p class="pulse-tag"><time datetime="2026-12-09">9 December 2026</time> · Special edition</p>
+<h1>Neuralese: When AI Agents Stop Communicating in Words</h1>
+<p class="pulse-deck">How latent-space communication could change agentic AI efficiency and token economics.</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-neuralese.svg" width="1200" height="600" alt="Two parallel paths from Agent A to Agent B. The first writes and re-encodes textual tokens; the second passes compatible numerical attention state. Both produce a final text answer."></figure>
+<p>What if the next major improvement in agentic AI efficiency comes not from generating tokens faster, but from generating fewer of them?</p>
+<h2>What changed</h2>
+<p>In <a href="https://aclanthology.org/P17-1022/">Translating Neuralese</a> (ACL 2017), Andreas, Dragan and Klein studied agents that learned to exchange numerical messages in games. They interpreted those messages by asking what beliefs they produced in the listener. These were not modern language models.</p>
+<p>A text-based agent generates a message token by token. The next agent encodes that text and processes it again. <a href="https://proceedings.mlr.press/v306/zou26k.html">LatentMAS</a> instead feeds a model’s hidden vectors back into itself for intermediate reasoning, then passes its attention cache, a numerical record of context, to a compatible agent. The models still compute, and the final answer is still text.</p>
+<p>Across nine reasoning and coding benchmarks, <a href="https://arxiv.org/html/2511.20639#S4.SS1">Zou and colleagues</a> reported average speedups of 4.0× and 4.3× and 70.8% and 83.7% fewer output tokens for sequential and hierarchical teams, respectively, versus matched text teams. The reported accuracy gain of up to 14.6% used a different comparator: a single agent.</p>
+<figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-neuralese-benchmarks.svg" width="1200" height="660" alt="LatentMAS versus matched text teams: sequential 4.0 times as fast, 70.8 per cent fewer output tokens; hierarchical 4.3 times as fast, 83.7 per cent fewer tokens. Up to 14.6 per cent higher accuracy versus a single-agent baseline. Benchmark results are not cost or energy measurements."></figure>
+<h2>Why it matters</h2>
+<p>Skipping intermediate text could cut latency and compute, and potentially energy. The study measured neither energy nor commercial savings. Moving large caches between machines can erase the advantage at scale. The December <a href="https://arxiv.org/abs/2612.03355">LatentCommBench preprint</a> found no average latent win against text or single-model baselines in its two settings. It was a different test, not a replication. <a href="https://arxiv.org/abs/2606.13594">Cross-model alignment</a> is possible in research prototypes, but compatibility is not automatic.</p>
+<p>A cache is hard to read because it is encoded for a model. That opacity is not evidence of deliberate concealment. Keep tool permissions enforceable and evidence, decisions and external actions inspectable.</p>
+<h2>What I’d measure</h2>
+<p>Take one workflow, such as checking evidence against a technical-file requirement. Compare one agent, a text team and a latent team against the same acceptance test. Record tail latency, transferred bytes and measured energy. Divide total inference, transfer, retry and human review cost by the number of outputs that pass. A cheaper token is useful; a cheaper accepted result is what matters.</p>
+<section class="pulse-chart" aria-labelledby="neuralese-video-title">
+<h2 id="neuralese-video-title">Watch the short explainer</h2>
+<video controls preload="metadata" width="960" height="540" style="width:100%;height:auto">
+<source src="Neuralese-Pulse.mp4" type="video/mp4">
+<track kind="captions" src="Neuralese-captions.vtt" srclang="en-GB" label="English">
+</video>
+<p><a href="Neuralese-transcript.txt">Read the video transcript and sources</a>.</p>
+</section>
+<section aria-labelledby="neuralese-references">
+<h2 id="neuralese-references">Scientific references</h2>
+<ol>
+<li>Andreas, Dragan and Klein (ACL 2017). <a href="https://aclanthology.org/P17-1022/">Translating Neuralese</a>.</li>
+<li>Zou and colleagues (ICML 2026). <a href="https://proceedings.mlr.press/v306/zou26k.html">Latent Collaboration in Multi-Agent Systems</a>. See <a href="https://arxiv.org/html/2511.20639#S4.SS1">section 4.1</a> for the benchmark comparisons.</li>
+<li>Tao and colleagues (2 December 2026, preprint). <a href="https://arxiv.org/abs/2612.03355">LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems</a>.</li>
+<li>Chen and colleagues (2026, preprint). <a href="https://arxiv.org/abs/2606.13594">See What I See, Know What I Think: Dense Latent Communication Across Heterogeneous Agents</a>.</li>
+</ol>
+</section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="frame">
+    <p>© 2026 BiotechVision.</p>
+    <div class="footer-links">
+      <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
+      <a href="/privacy.html">Privacy</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/analytics.js" defer></script>
+</body></html>

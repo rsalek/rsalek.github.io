@@ -1,0 +1,42 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.137
+What if the fastest message is the one you never have to write?
+
+00:00:03.137 --> 00:00:09.398
+Back in 2017, researchers studied numerical messages learned by agents
+in simple games.
+
+00:00:09.417 --> 00:00:13.402
+In a text team, Agent A writes a message token by token.
+
+00:00:13.402 --> 00:00:16.783
+Agent B then has to encode and process it again.
+
+00:00:16.792 --> 00:00:21.659
+Latent collaboration passes numerical attention state between compatible
+agents.
+
+00:00:21.659 --> 00:00:25.783
+The models still compute, and the final answer is still text.
+
+00:00:25.792 --> 00:00:33.968
+Across nine benchmarks, LatentMAS ran about four times as fast and used
+seventy-one to eighty-four per cent fewer output tokens.
+
+00:00:33.968 --> 00:00:38.394
+Its headline accuracy gain used a different baseline: one agent.
+
+00:00:38.417 --> 00:00:42.587
+A December preprint found no average latent win in its two setups.
+
+00:00:42.587 --> 00:00:48.514
+Large caches can be costly to move. Energy and commercial savings were
+not measured by LatentMAS.
+
+00:00:48.542 --> 00:00:52.747
+Measure the cost of each accepted result, including retries and review.
+
+00:00:52.747 --> 00:00:58.209
+Numerical opacity is not secrecy. Keep tool actions and evidence
+auditable.

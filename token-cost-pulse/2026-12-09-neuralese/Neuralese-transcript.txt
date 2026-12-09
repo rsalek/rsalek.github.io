@@ -1,0 +1,46 @@
+Neuralese · video transcript
+
+BiotechVision · Token Cost Pulse special edition · 9 December 2026
+
+Neuralese
+What if the fastest message is the one you never have to write?
+Back in 2017, researchers studied numerical messages learned by agents in simple games.
+
+On-screen source: Andreas, Dragan and Klein · ACL 2017
+
+The text hand-off
+In a text team, Agent A writes a message token by token.
+Agent B then has to encode and process it again.
+
+On-screen source: Conventional text-based multi-agent system
+
+The latent hand-off
+Latent collaboration passes numerical attention state between compatible agents.
+The models still compute, and the final answer is still text.
+
+On-screen source: Zou et al. · ICML 2026 · Sections 3.1–3.2
+
+What the study found
+Across nine benchmarks, LatentMAS ran about four times as fast and used seventy-one to eighty-four per cent fewer output tokens.
+Its headline accuracy gain used a different baseline: one agent.
+
+On-screen source: Zou et al. · ICML 2026 · Section 4.1
+
+What we still don’t know
+A December preprint found no average latent win in its two setups.
+Large caches can be costly to move. Energy and commercial savings were not measured by LatentMAS.
+
+On-screen source: Tao et al. · LatentCommBench · arXiv preprint, 2 Dec 2026
+
+Cost per accepted task
+Measure the cost of each accepted result, including retries and review.
+Numerical opacity is not secrecy. Keep tool actions and evidence auditable.
+
+On-screen source: Sources: ACL 2017 · ICML 2026 · arXiv:2612.03355
+
+References
+- Andreas, Dragan and Klein (ACL 2017), Translating Neuralese: https://aclanthology.org/P17-1022/.
+- Zou and colleagues (ICML 2026), Latent Collaboration in Multi-Agent Systems: https://proceedings.mlr.press/v306/zou26k.html.
+- Tao and colleagues (2026 preprint), LatentCommBench: https://arxiv.org/abs/2612.03355.
+
+Synthetic British-English narration: Piper Cori voice, using the Hi-Fi Multi-Speaker English TTS Dataset: https://www.openslr.org/109/ (NVIDIA, CC BY 4.0), which includes Cori Samuel’s LibriVox recordings.
