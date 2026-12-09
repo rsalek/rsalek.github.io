@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.024
+What if one agent could hand off its work without writing a message?
+
+00:00:05.024 --> 00:00:13.035
+In twenty seventeen, researchers studied how agents learned to send
+numerical messages in simple games.
+
+00:00:13.042 --> 00:00:17.682
+In a text-based team, the first agent writes out a message.
+
+00:00:17.682 --> 00:00:22.002
+The second agent then has to process that text again.
+
+00:00:22.042 --> 00:00:29.498
+With latent communication, compatible agents can pass internal numerical
+state directly.
+
+00:00:29.498 --> 00:00:35.375
+They still do the computation. And the final answer is still readable
+text.
+
+00:00:35.375 --> 00:00:42.660
+In nine benchmarks, latent teams were about four times as fast as their
+text counterparts.
+
+00:00:42.660 --> 00:00:48.559
+They generated seventy-one to eighty-four per cent fewer output tokens.
+
+00:00:48.559 --> 00:00:54.778
+The headline accuracy gain was against a different baseline: a single
+agent.
+
+00:00:54.792 --> 00:01:00.648
+In two newer tests, latent teams showed no average accuracy advantage.
+
+00:01:00.648 --> 00:01:09.021
+And fewer tokens can still mean more data to move. We do not yet know
+the energy or cost savings in production.
+
+00:01:09.042 --> 00:01:16.306
+Measure the cost per result that passes review. Count failed attempts
+and the time spent checking them.
+
+00:01:16.306 --> 00:01:20.626
+Keep the evidence and every external action auditable.

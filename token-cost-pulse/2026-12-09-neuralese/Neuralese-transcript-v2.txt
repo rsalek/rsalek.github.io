@@ -1,0 +1,47 @@
+Neuralese · video transcript
+
+BiotechVision · Token Cost Pulse special edition · 9 December 2026
+
+Neuralese
+What if one agent could hand off its work without writing a message?
+In twenty seventeen, researchers studied how agents learned to send numerical messages in simple games.
+
+On-screen source: Andreas, Dragan and Klein · ACL 2017
+
+The text hand-off
+In a text-based team, the first agent writes out a message.
+The second agent then has to process that text again.
+
+On-screen source: Conventional text-based multi-agent system
+
+The latent hand-off
+With latent communication, compatible agents can pass internal numerical state directly.
+They still do the computation. And the final answer is still readable text.
+
+On-screen source: Zou et al. · ICML 2026 · Sections 3.1–3.2
+
+What the study found
+In nine benchmarks, latent teams were about four times as fast as their text counterparts.
+They generated seventy-one to eighty-four per cent fewer output tokens.
+The headline accuracy gain was against a different baseline: a single agent.
+
+On-screen source: Zou et al. · ICML 2026 · Section 4.1
+
+What we still don’t know
+In two newer tests, latent teams showed no average accuracy advantage.
+And fewer tokens can still mean more data to move. We do not yet know the energy or cost savings in production.
+
+On-screen source: Tao et al. · LatentCommBench · arXiv preprint, 2 Dec 2026
+
+Cost per accepted task
+Measure the cost per result that passes review. Count failed attempts and the time spent checking them.
+Keep the evidence and every external action auditable.
+
+On-screen source: Sources: ACL 2017 · ICML 2026 · arXiv:2612.03355
+
+References
+- Andreas, Dragan and Klein (ACL 2017), Translating Neuralese: https://aclanthology.org/P17-1022/.
+- Zou and colleagues (ICML 2026), Latent Collaboration in Multi-Agent Systems: https://proceedings.mlr.press/v306/zou26k.html.
+- Tao and colleagues (2026 preprint), LatentCommBench: https://arxiv.org/abs/2612.03355.
+
+Narration: Kokoro-82M, British English George synthetic voice.
