@@ -2,7 +2,7 @@ const menu = document.querySelector(".bv-menu");
 const primary = document.querySelector("#bv-primary");
 
 if (menu && primary) {
-  const mobile = matchMedia("(max-width: 960px)");
+  const mobile = matchMedia("(max-width: 1120px)");
   const setOpen = (open) => menu.setAttribute("aria-expanded", String(open));
   menu.hidden = false;
   menu.addEventListener("click", () => setOpen(menu.getAttribute("aria-expanded") !== "true"));

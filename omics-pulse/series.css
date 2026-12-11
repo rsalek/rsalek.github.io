@@ -1,11 +1,9 @@
-.om-edition .om-cover figcaption { padding: .65rem .9rem; font-size: .88em; color: var(--muted); }
 .om-edition .amlnums { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .55rem; margin: 1.35rem 0; }
 .om-edition .amlnums div { padding: .7rem; border: 1px solid var(--line); border-radius: .45rem; background: var(--soft); }
 .om-edition .amlnums strong, .om-edition .amlnums span { display: block; }
 .om-edition .amlnums strong { font-size: 1.35rem; color: var(--accent); }
 .om-edition .amlnums span { font-size: .89rem; color: var(--muted); }
 .om-edition .meta { color: var(--muted); font-size: .95rem; }
-.om-edition .reference-list li { margin-bottom: .6rem; overflow-wrap: anywhere; }
 .om-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: .45rem; }
 .om-comparison table { width: 100%; border-collapse: collapse; text-align: left; line-height: 1.4; font-size: .94em; }
 .om-comparison caption { text-align: left; padding: .65rem .7rem; color: var(--muted); }

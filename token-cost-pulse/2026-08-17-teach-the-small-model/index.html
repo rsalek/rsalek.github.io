@@ -34,6 +34,7 @@
         <a href="/research/">Research</a>
         <a href="/token-cost-pulse/" aria-current="location">Token Cost Pulse</a>
         <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/el-nino/">El Niño</a>
         <a href="/contact.html">Contact</a>
       </nav>
     </div>
@@ -41,24 +42,27 @@
   <main id="content" class="frame pulse" tabindex="-1">
     <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/token-cost-pulse/">Token Cost Pulse</a></li><li aria-current="page">Edition</li></ol></nav>
 <article class="pulse-article">
-<p class="pulse-tag"><time datetime="2026-08-17">17 August 2026</time> · Adaptive Routing</p>
+<p class="pulse-tag">Token Cost Pulse · <time datetime="2026-08-17">17 August 2026</time> · Adaptive routing</p>
 <h1>Teach the Small Model What It Misses</h1>
+<p class="pulse-byline">By <a href="/about.html">Reza Salek</a> · 2 min read</p>
 <p class="pulse-deck">MERA uses repeated failures to teach a small model, then checks its work before relying on it.</p>
 <figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-2026-08-17-teach-the-small-model.svg" width="504" height="252" alt="A failed small-model attempt becomes a checked teaching example. A verifier checks the next attempt and sends failed cases to a stronger model."></figure>
 <h2>What changed</h2><p>The <a href="https://arxiv.org/html/2608.10333v1">MERA preprint</a> takes a different approach to routing: it uses failed runs to improve the cheaper model, rather than asking a router to work around a fixed set of weaknesses. A larger model generates examples that can be checked by running them. The team uses those examples to update the smaller model and retains a verifier that sends failed attempts to the larger model.</p>
 <h2>Why it matters</h2><p>On 582 held-out coding tasks, adapting Qwen2.5-Coder-1.5B raised its direct pass rate from 28.7% to 49.7%. With checking and fallback included, the combined system passed 88.3% versus 86.9% for always using the larger model. The authors estimated serving cost at 60.8% of that baseline, assuming a small-model call cost one-tenth as much. That is a cost model, not a provider bill. The separate tool-use experiment had only 35 tasks, too few to establish that the improvement generalises. If a wrong answer is hard to detect, a cheap first attempt can simply add a second bill and more delay.</p>
 <h2>What I’d measure</h2><p>Start with a narrow job: extracting assay units from instrument exports where the correct units can be checked against a reference. Hold back examples from unseen instruments, and track silent errors, fallback rate and cost per accepted extraction. Add the work needed to prepare examples, run the verifier and retrain. If unfamiliar inputs still fail silently, keep that subset on the stronger model or send it to a reviewer.</p>
-<p><a href="https://arxiv.org/html/2608.10333v1">MERA preprint · Tables 1–3 and experimental setup</a></p>
+<h2>Sources</h2>
+<ol class="reference-list"><li><a href="https://arxiv.org/html/2608.10333v1">MERA preprint · Tables 1–3 and experimental setup</a></li></ol>
+<!-- pulse:endmatter -->
+<nav class="pulse-editions" aria-label="Edition navigation">
+<a rel="prev" href="/token-cost-pulse/2026-08-10-share-the-gpu/">← Previous edition</a>
+<a href="/token-cost-pulse/#archive">Token Cost Pulse archive</a>
+<a rel="next" href="/token-cost-pulse/2026-08-24-faster-tokens-cheaper-tasks/">Next edition →</a>
+</nav>
 </article>
   </main>
-  <footer class="site-footer">
-    <div class="frame">
-      <p>© 2026 BiotechVision.</p>
-      <div class="footer-links">
-        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
-        <a href="/privacy.html">Privacy</a>
-      </div>
-    </div>
+  <footer class="bv-footer">
+    <div><strong>© 2026 BiotechVision</strong><a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a></div>
+    <nav aria-label="Footer"><a href="/reports/">Reports</a><a href="/research/">Research</a><a href="/token-cost-pulse/">Token Cost Pulse</a><a href="/omics-pulse/">Omics Pulse</a><a href="/el-nino/">El Niño</a><a href="/contact.html">Contact</a><a href="/privacy.html#analytics">Privacy and analytics</a></nav>
   </footer>
   <script src="/assets/analytics.js" defer></script>
 </body>

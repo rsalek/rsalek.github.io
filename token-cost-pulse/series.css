@@ -1,8 +1,15 @@
 .pulse{padding-block:clamp(30px,6vw,78px)}
-.pulse h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.02;margin:0 0 .25em;max-width:18ch}
+.pulse h1{font-size:clamp(2.375rem,6vw,4rem);line-height:1.06;margin:0 0 .25em;max-width:20ch;overflow-wrap:anywhere}
+.pulse article.pulse-article h1{font-size:clamp(2rem,5vw,3.25rem);max-width:26ch}
 .pulse h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;margin:1.5em 0 .45em}
 .pulse p{max-width:68ch;margin:.65em 0 1em}
-.pulse-tag{color:var(--accent);font-size:.8em;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.pulse-tag{color:var(--accent);font-size:clamp(.875rem,1.5vw,1rem);font-weight:700;letter-spacing:.025em}
+.pulse .pulse-byline{font-size:1rem;color:var(--muted)}
+.pulse .reference-list{padding-inline-start:1.5em;overflow-wrap:anywhere}
+.pulse .reference-list li{margin-bottom:.6rem}
+.pulse-editions{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:space-between;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line)}
+.pulse-editions a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.pulse-illustration figcaption{padding:.65rem .9rem;font-size:.88em;color:var(--muted)}
 .pulse-deck{color:var(--muted);font-size:clamp(1.1rem,2.5vw,1.5rem)}
 .pulse-article{max-width:76ch}
 .pulse-card{padding:1rem 0 1.2rem;border-top:1px solid var(--line)}

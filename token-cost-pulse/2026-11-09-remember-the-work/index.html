@@ -34,6 +34,7 @@
         <a href="/research/">Research</a>
         <a href="/token-cost-pulse/" aria-current="location">Token Cost Pulse</a>
         <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/el-nino/">El Niño</a>
         <a href="/contact.html">Contact</a>
       </nav>
     </div>
@@ -41,24 +42,31 @@
   <main id="content" class="frame pulse" tabindex="-1">
     <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/token-cost-pulse/">Token Cost Pulse</a></li><li aria-current="page">Edition</li></ol></nav>
 <article class="pulse-article">
-<p class="pulse-tag"><time datetime="2026-11-09">9 November 2026</time> · Persistent cache</p>
+<p class="pulse-tag">Token Cost Pulse · <time datetime="2026-11-09">9 November 2026</time> · Persistent cache</p>
 <h1>Remember the Work, Not Just the Prompt</h1>
+<p class="pulse-byline">By <a href="/about.html">Reza Salek</a> · 2 min read</p>
 <p class="pulse-deck">What if a returning AI agent could pick up where it left off?</p>
 <figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-flash.svg" width="960" height="480" alt="A server puts saved model context on shared flash. A later request can retrieve it rather than processing the long prompt again."></figure>
 <p>When a research agent returns to a long evidence bundle, it can pay to process the same material again. A key–value cache preserves the model’s intermediate work. The question is whether that work is worth saving once it no longer fits in fast GPU memory.</p>
 <h2>What changed</h2><p>In a joint <a href="https://www.supermicro.com/solutions/validated-design/IBM-Storage-Scale-ECE--NVIDIA-Dynamo--SpectrumX--SMCI-Petascale.pdf#page=17">reference design from Supermicro, IBM and NVIDIA</a>, the system kept reusable context on shared flash. On a long-context test with 200 requests, it served <strong>4.26 requests per second</strong> versus <strong>0.19</strong> when the model recomputed the context. That is about 22× in this vendor test, not a comparison against an already optimised cache.</p>
 <h2>Why it matters</h2><p>Storage and networking add cost, so the useful question is how often the context comes back. <a href="https://github.com/vllm-project/vllm/releases/tag/v0.33.0">vLLM 0.33’s release notes</a> offer a separate example of avoiding wasted work: a scheduling change raised output throughput from 1,373 to 3,390 tokens per second in one DeepSeek V4.1-Flash configuration. That is a developer benchmark with a different workload and metric, not an extra gain to stack on top.</p>
 <h2>What I’d measure</h2><p>Compare the cost of restoring the same context with the cost of rebuilding it. Include cache writes, storage, networking and the time users actually wait. Run one test with repeated evidence and one with fresh documents so the repeat-heavy test doesn’t overstate the savings.</p>
+<h2>Sources</h2>
+<ol class="reference-list">
+<li><a href="https://www.supermicro.com/solutions/validated-design/IBM-Storage-Scale-ECE--NVIDIA-Dynamo--SpectrumX--SMCI-Petascale.pdf#page=17">supermicro.com · Reference design from Supermicro, IBM and NVIDIA</a></li>
+<li><a href="https://github.com/vllm-project/vllm/releases/tag/v0.33.0">github.com · vLLM 0.33’s release notes</a></li>
+</ol>
+<!-- pulse:endmatter -->
+<nav class="pulse-editions" aria-label="Edition navigation">
+<a rel="prev" href="/token-cost-pulse/2026-11-02-one-agent-different-chips/">← Previous edition</a>
+<a href="/token-cost-pulse/#archive">Token Cost Pulse archive</a>
+<a rel="next" href="/token-cost-pulse/2026-11-16-hidden-cost-of-ai-agents/">Next edition →</a>
+</nav>
 </article>
   </main>
-  <footer class="site-footer">
-    <div class="frame">
-      <p>© 2026 BiotechVision.</p>
-      <div class="footer-links">
-        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
-        <a href="/privacy.html">Privacy</a>
-      </div>
-    </div>
+  <footer class="bv-footer">
+    <div><strong>© 2026 BiotechVision</strong><a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a></div>
+    <nav aria-label="Footer"><a href="/reports/">Reports</a><a href="/research/">Research</a><a href="/token-cost-pulse/">Token Cost Pulse</a><a href="/omics-pulse/">Omics Pulse</a><a href="/el-nino/">El Niño</a><a href="/contact.html">Contact</a><a href="/privacy.html#analytics">Privacy and analytics</a></nav>
   </footer>
   <script src="/assets/analytics.js" defer></script>
 </body>

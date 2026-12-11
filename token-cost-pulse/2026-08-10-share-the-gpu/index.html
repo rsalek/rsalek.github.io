@@ -34,6 +34,7 @@
         <a href="/research/">Research</a>
         <a href="/token-cost-pulse/" aria-current="location">Token Cost Pulse</a>
         <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/el-nino/">El Niño</a>
         <a href="/contact.html">Contact</a>
       </nav>
     </div>
@@ -41,24 +42,26 @@
   <main id="content" class="frame pulse" tabindex="-1">
     <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/token-cost-pulse/">Token Cost Pulse</a></li><li aria-current="page">Edition</li></ol></nav>
 <article class="pulse-article">
-<p class="pulse-tag"><time datetime="2026-08-10">10 August 2026</time> · Agent Scheduling</p>
+<p class="pulse-tag">Token Cost Pulse · <time datetime="2026-08-10">10 August 2026</time> · Agent scheduling</p>
 <h1>Share the GPU While the Agent Waits</h1>
+<p class="pulse-byline">By <a href="/about.html">Reza Salek</a> · 2 min read</p>
 <p class="pulse-deck">An agent can be busy while its GPU sits idle. Agora tests what happens when other agents use that spare capacity.</p>
 <figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-2026-08-10-share-the-gpu.svg" width="504" height="252" alt="Two GPU timelines compare unused gaps on dedicated GPUs with shared GPU slots used by the other agent while a tool runs."></figure>
 <h2>What changed</h2><p>The researchers behind <a href="https://arxiv.org/html/2608.04458v1">Architectural Implications of Agentic AI Workflows</a> studied how agents alternate between model calls, tools and coordination. They used those observations to build Agora, a prototype that can move inactive agent state to host memory and bring it back before the next model call. That lets other agents use the GPU while the first one is waiting on a tool.</p>
 <h2>Why it matters</h2><p>In the paper’s high-load Owl test, Agora used roughly one-third fewer GPUs and completed 22% more tasks per hour than the dedicated-GPU baseline. Those figures imply about 45% fewer allocated GPU-hours per completed task in that test: divide the remaining GPU share, about two-thirds, by 1.22. That calculation leaves out CPU, memory, networking and other costs. It was not a production saving. The useful counterexample is CORAL: reclaiming half the GPUs cut tasks per hour by 55% and made the slowest tasks much slower. Sharing hardware works only when the agents leave gaps that the scheduler can actually fill.</p>
 <h2>What I’d measure</h2><p>Replay a batch of research agents that alternate between document retrieval and synthesis. Keep the model and output checks fixed. Measure completed tasks per GPU-hour, how often the GPU waits for a tool, and how long the slowest runs take. Repeat with more simultaneous sessions and longer documents. If extra sharing makes accepted results arrive later, or if moving state keeps the GPU waiting, reduce how much capacity you reclaim.</p>
-<p><a href="https://arxiv.org/html/2608.04458v1">Agora preprint · Table III and Section V-A</a></p>
+<h2>Sources</h2>
+<ol class="reference-list"><li><a href="https://arxiv.org/html/2608.04458v1">Agora preprint · Table III and Section V-A</a></li></ol>
+<!-- pulse:endmatter -->
+<nav class="pulse-editions" aria-label="Edition navigation">
+<a href="/token-cost-pulse/#archive">Token Cost Pulse archive</a>
+<a rel="next" href="/token-cost-pulse/2026-08-17-teach-the-small-model/">Next edition →</a>
+</nav>
 </article>
   </main>
-  <footer class="site-footer">
-    <div class="frame">
-      <p>© 2026 BiotechVision.</p>
-      <div class="footer-links">
-        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
-        <a href="/privacy.html">Privacy</a>
-      </div>
-    </div>
+  <footer class="bv-footer">
+    <div><strong>© 2026 BiotechVision</strong><a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a></div>
+    <nav aria-label="Footer"><a href="/reports/">Reports</a><a href="/research/">Research</a><a href="/token-cost-pulse/">Token Cost Pulse</a><a href="/omics-pulse/">Omics Pulse</a><a href="/el-nino/">El Niño</a><a href="/contact.html">Contact</a><a href="/privacy.html#analytics">Privacy and analytics</a></nav>
   </footer>
   <script src="/assets/analytics.js" defer></script>
 </body>

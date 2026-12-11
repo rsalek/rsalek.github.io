@@ -11,6 +11,7 @@ const links = [
   ["/research/", "Research"],
   ["/token-cost-pulse/", "Token Cost Pulse"],
   ["/omics-pulse/", "Omics Pulse"],
+  ["/el-nino/", "El Niño"],
   ["/contact.html", "Contact"],
 ];
 const assets = '  <link rel="stylesheet" href="/assets/navigation.css">\n  <script src="/assets/navigation.js" defer></script>\n';
@@ -36,6 +37,9 @@ ${anchors}
 
 function breadcrumb(route, section) {
   if (route === "/") return "";
+  if (route === "/Metabolomics--Practical--Guide/") {
+    return '\n    <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/about.html">About</a></li><li><a href="/about.html#selected-publication">Selected publications</a></li><li aria-current="page">Metabolomics practical guide</li></ol></nav>';
+  }
   const label = links.find(([href]) => href === (section || route))?.[1]
     ?? (route === "/privacy.html" ? "Privacy" : "Page not found");
   const items = ['<li><a href="/">Home</a></li>'];
@@ -46,7 +50,8 @@ function breadcrumb(route, section) {
 
 function sync(file, route, library = false) {
   const original = readFileSync(file, "utf8");
-  const section = links.find(([href]) => href.endsWith("-pulse/") && route !== href && route.startsWith(href))?.[0];
+  const section = route === "/Metabolomics--Practical--Guide/" ? "/about.html"
+    : links.find(([href]) => href.endsWith("-pulse/") && route !== href && route.startsWith(href))?.[0];
   let html = original.replace(assets, "").replace("</head>", assets + "</head>");
   if (headerPattern.test(html)) html = html.replace(headerPattern, header(route, section));
   else if (library) html = html.replace('  <header class="library-nav">', header(route, section) + '\n  <div class="library-nav">')
@@ -55,6 +60,12 @@ function sync(file, route, library = false) {
   else throw new Error(`Missing header in ${file}`);
   html = html.replace(breadcrumbPattern, "").replace(backPattern, "")
     .replace(/<main\b[^>]*>/, (main) => main + breadcrumb(route, section));
+  const footer = `<footer class="bv-footer">
+    <div><strong>© 2026 BiotechVision</strong><a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a></div>
+    <nav aria-label="Footer">${links.slice(3).map(([url, text]) => `<a href="${url}">${text}</a>`).join("")}<a href="/privacy.html#analytics">Privacy and analytics</a></nav>
+  </footer>`;
+  html = html.replace(/<footer class="(?:site-footer|library-footer|bv-footer)">[\s\S]*?<\/footer>/, footer);
+  if (!html.includes(footer)) throw new Error("Missing footer in " + file);
   if (html === original) return;
   if (process.argv.includes("--check")) {
     console.error(`Navigation needs updating in ${file}`);
@@ -67,7 +78,7 @@ for (const entry of readdirSync(root, { withFileTypes: true })) {
     sync(join(root, entry.name), entry.name === "index.html" ? "/" : `/${entry.name}`);
   }
 }
-for (const series of ["token-cost-pulse", "omics-pulse"]) {
+for (const series of ["token-cost-pulse", "omics-pulse", "el-nino"]) {
   sync(join(root, series, "index.html"), `/${series}/`);
   for (const entry of readdirSync(join(root, series), { withFileTypes: true })) {
     if (entry.isDirectory() && /^\d{4}-\d{2}-\d{2}-/.test(entry.name)) {
@@ -75,6 +86,8 @@ for (const series of ["token-cost-pulse", "omics-pulse"]) {
     }
   }
 }
+const book = process.argv.indexOf("--book");
+if (book !== -1) sync(resolve(process.argv[book + 1], "index.html"), "/Metabolomics--Practical--Guide/");
 for (const library of ["reports", "research"]) {
   const flag = process.argv.indexOf(`--${library}`);
   if (flag !== -1) sync(resolve(process.argv[flag + 1], "index.html"), `/${library}/`, true);

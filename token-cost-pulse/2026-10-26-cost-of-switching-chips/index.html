@@ -34,6 +34,7 @@
         <a href="/research/">Research</a>
         <a href="/token-cost-pulse/" aria-current="location">Token Cost Pulse</a>
         <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/el-nino/">El Niño</a>
         <a href="/contact.html">Contact</a>
       </nav>
     </div>
@@ -41,24 +42,32 @@
   <main id="content" class="frame pulse" tabindex="-1">
     <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/token-cost-pulse/">Token Cost Pulse</a></li><li aria-current="page">Edition</li></ol></nav>
 <article class="pulse-article">
-<p class="pulse-tag"><time datetime="2026-10-26">26 October 2026</time> · Hardware portability</p>
+<p class="pulse-tag">Token Cost Pulse · <time datetime="2026-10-26">26 October 2026</time> · Hardware portability</p>
 <h1>The Cost of Switching Chips</h1>
+<p class="pulse-byline">By <a href="/about.html">Reza Salek</a> · 2 min read</p>
 <p class="pulse-deck">If your inference stack can move to another chip, what does it really cost to switch?</p>
 <figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-switching-chips.svg" width="960" height="480" alt="PyTorch branches into two distinct routes: TorchTPU for Google TPUs and TorchNeuron for AWS Trainium."></figure>
 <p>A research team running an evidence-review agent might find a cheaper accelerator on paper. But the savings can disappear if migrating means rewriting serving code, rebuilding deployment tools and validating every output again. October’s PyTorch announcements made one part of that move easier to test.</p>
 <h2>What changed</h2><p>On 20 October, <a href="https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus">Google open-sourced TorchTPU</a> and <a href="https://developers.googleblog.com/en/announcing-new-vllm-and-sglang-inference-engines-on-tpu/">announced native TPU backends for vLLM and SGLang</a>. In Google’s announcement, Meta’s PyTorch-TPU lead said SGLang-TorchTPU was already running in production at Meta. That confirms a deployment, not its scale or economics. On the same day, <a href="https://aws.amazon.com/about-aws/whats-new/2026/10/aws-announce-native-pytorch-support-trainium/">AWS announced TorchNeuron in public beta</a> for Trainium2 and Trainium3. That is a separate route through PyTorch, not a claim that the same serving stack runs unchanged on both clouds.</p>
 <h2>Why it matters</h2><p>A familiar framework cuts some of the work needed to try a different chip. It doesn’t make the chips interchangeable: model support, kernels, memory, networking and tuning can still differ. Google reported a modelled cost of <strong>2.01 US cents per million tokens</strong> for its best listed Qwen3.5 configuration on Ironwood. That is a particular benchmark result, not a retail API price or a forecast for a scientific workload.</p>
 <h2>What I’d measure</h2><p>Replay the same evidence-review tasks on the current stack and one alternative. Keep the model, inputs and quality bar fixed; score citation accuracy and unsupported claims, then compare cost per task that passes and 95th-percentile turnaround time. Count migration and validation hours separately. The decision is whether the savings on successful tasks are enough to pay back the move.</p>
+<h2>Sources</h2>
+<ol class="reference-list">
+<li><a href="https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus">cloud.google.com · Google open-sourced TorchTPU</a></li>
+<li><a href="https://developers.googleblog.com/en/announcing-new-vllm-and-sglang-inference-engines-on-tpu/">developers.googleblog.com · Native TPU backends for vLLM and SGLang</a></li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/aws-announce-native-pytorch-support-trainium/">aws.amazon.com · AWS announced TorchNeuron in public beta</a></li>
+</ol>
+<!-- pulse:endmatter -->
+<nav class="pulse-editions" aria-label="Edition navigation">
+<a rel="prev" href="/token-cost-pulse/2026-10-19-more-from-the-same-gpu/">← Previous edition</a>
+<a href="/token-cost-pulse/#archive">Token Cost Pulse archive</a>
+<a rel="next" href="/token-cost-pulse/2026-11-02-one-agent-different-chips/">Next edition →</a>
+</nav>
 </article>
   </main>
-  <footer class="site-footer">
-    <div class="frame">
-      <p>© 2026 BiotechVision.</p>
-      <div class="footer-links">
-        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
-        <a href="/privacy.html">Privacy</a>
-      </div>
-    </div>
+  <footer class="bv-footer">
+    <div><strong>© 2026 BiotechVision</strong><a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a></div>
+    <nav aria-label="Footer"><a href="/reports/">Reports</a><a href="/research/">Research</a><a href="/token-cost-pulse/">Token Cost Pulse</a><a href="/omics-pulse/">Omics Pulse</a><a href="/el-nino/">El Niño</a><a href="/contact.html">Contact</a><a href="/privacy.html#analytics">Privacy and analytics</a></nav>
   </footer>
   <script src="/assets/analytics.js" defer></script>
 </body>

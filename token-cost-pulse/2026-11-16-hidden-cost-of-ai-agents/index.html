@@ -34,6 +34,7 @@
         <a href="/research/">Research</a>
         <a href="/token-cost-pulse/" aria-current="location">Token Cost Pulse</a>
         <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/el-nino/">El Niño</a>
         <a href="/contact.html">Contact</a>
       </nav>
     </div>
@@ -41,8 +42,9 @@
   <main id="content" class="frame pulse" tabindex="-1">
     <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/token-cost-pulse/">Token Cost Pulse</a></li><li aria-current="page">Edition</li></ol></nav>
 <article class="pulse-article">
-<p class="pulse-tag"><time datetime="2026-11-16">16 November 2026</time> · Scheduling and resilience</p>
+<p class="pulse-tag">Token Cost Pulse · <time datetime="2026-11-16">16 November 2026</time> · Scheduling and resilience</p>
 <h1>The Hidden Cost of AI Agents</h1>
+<p class="pulse-byline">By <a href="/about.html">Reza Salek</a> · 2 min read</p>
 <p class="pulse-deck">Why a busier queue can make the same hardware do less work.</p>
 <figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-bottleneck.webp" width="960" height="480" alt="Queued requests enter prompt processing before generation. A curved arrow shows GPU capacity moving towards the prompt-processing bottleneck."></figure>
 <p>An agent doesn’t ask a model one question and leave. It returns after searching, running code or reading a file. A burst of returning agents can overload the stages that process their context while other hardware sits idle.</p>
@@ -52,16 +54,22 @@
 <p>A short burst can have a surprisingly long tail. In a <a href="https://arxiv.org/abs/2611.13412">separate preprint</a>, cache reuse fell to around 10% and throughput stayed at roughly half the healthy run’s level after the burst ended. When more context has to be processed again, requests take longer and overlap more, crowding out still more cached context.</p>
 <h2>What I’d measure</h2>
 <p>Take a batch of scientific agents processing the same evidence set. Add a brief surge, then go back to normal traffic. Measure how long it takes to recover, and what you paid per task that actually passed review. Both studies are controlled research, not independent evidence of production savings.</p>
+<h2>Sources</h2>
+<ol class="reference-list">
+<li><a href="https://arxiv.org/html/2611.12304v2#A3.T4">arXiv 2611.12304v2 · Evolving Infra</a></li>
+<li><a href="https://arxiv.org/abs/2611.13412">arXiv 2611.13412 · Cache reuse and recovery after a traffic burst</a></li>
+</ol>
+<!-- pulse:endmatter -->
+<nav class="pulse-editions" aria-label="Edition navigation">
+<a rel="prev" href="/token-cost-pulse/2026-11-09-remember-the-work/">← Previous edition</a>
+<a href="/token-cost-pulse/#archive">Token Cost Pulse archive</a>
+<a rel="next" href="/token-cost-pulse/2026-11-23-memory-timing-advantage/">Next edition →</a>
+</nav>
 </article>
   </main>
-  <footer class="site-footer">
-    <div class="frame">
-      <p>© 2026 BiotechVision.</p>
-      <div class="footer-links">
-        <a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a>
-        <a href="/privacy.html">Privacy</a>
-      </div>
-    </div>
+  <footer class="bv-footer">
+    <div><strong>© 2026 BiotechVision</strong><a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a></div>
+    <nav aria-label="Footer"><a href="/reports/">Reports</a><a href="/research/">Research</a><a href="/token-cost-pulse/">Token Cost Pulse</a><a href="/omics-pulse/">Omics Pulse</a><a href="/el-nino/">El Niño</a><a href="/contact.html">Contact</a><a href="/privacy.html#analytics">Privacy and analytics</a></nav>
   </footer>
   <script src="/assets/analytics.js" defer></script>
 </body>

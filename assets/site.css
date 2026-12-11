@@ -72,7 +72,7 @@ p { margin: 0; }
     max(var(--gutter), calc((100vw - var(--page)) / 2));
   align-self: center;
 }
-.hero h1 { font-size: clamp(46px, 5.6vw, 84px); max-width: 13ch; }
+.hero h1 { font-size: clamp(42px, 5.6vw, 76px); max-width: 13ch; }
 .hero p { margin-top: 23px; color: #e9dfeb; max-width: 41ch; font-size: clamp(19px, 1.7vw, 24px); }
 .hero-media { min-width: 0; min-height: 100%; position: relative; }
 .hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 57% 50%; position: absolute; inset: 0; display: block; }
@@ -102,6 +102,13 @@ p { margin: 0; }
 .service-tile a:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
 .service-tile .arrow { position: absolute; top: 20px; right: 0; color: var(--accent); }
 .service-tile p { margin-top: 9px; color: var(--muted); font-size: 17px; }
+.latest { padding-top: 0; }
+.latest-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: 24px; margin-top: 24px; }
+.latest-grid article { border-top: 1px solid var(--line); padding-block: 16px; }
+.latest-grid p { font-size: 16px; color: var(--accent); font-weight: 600; }
+.latest-grid time { display: block; font-size: 15px; color: var(--muted); margin-block: 4px 12px; }
+.latest-grid a { color: var(--ink); text-decoration: none; }
+.latest-grid a:hover { text-decoration: underline; }
 .publications { background: var(--soft); }
 .publications .frame { display: grid; grid-template-columns: 1fr 1.35fr; gap: 28px 65px; }
 .publications h2 { max-width: 13ch; }
@@ -113,7 +120,7 @@ p { margin: 0; }
 .publication-links .arrow { grid-column: 2; grid-row: 1; color: var(--accent); align-self: center; }
 
 .interior-heading { background: var(--soft); padding-block: clamp(38px, 6vw, 78px); }
-.interior-heading h1 { font-size: clamp(44px, 6vw, 74px); }
+.interior-heading h1 { font-size: clamp(40px, 6vw, 64px); }
 .interior-content { padding-block: clamp(28px, 5vw, 65px); }
 .prose { max-width: 68ch; }
 .prose p + p, .prose h2 + p { margin-top: 16px; }
