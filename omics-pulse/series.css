@@ -11,7 +11,9 @@
 .om-comparison caption { text-align: left; padding: .65rem .7rem; color: var(--muted); }
 .om-comparison th, .om-comparison td { padding: .65rem .7rem; vertical-align: top; border-top: 1px solid var(--line); }
 .om-comparison thead { background: var(--soft); }
+.om-comparison .om-table-hint { display: none; color: var(--muted); font-size: .9em; }
 @media (max-width: 540px) {
+  .om-comparison .om-table-hint { display: block; }
   .om-comparison table { min-width: 32rem; }
   .om-comparison td, .om-comparison th { padding: .55rem; }
   .om-edition .amlnums { grid-template-columns: 1fr; }

@@ -17,24 +17,29 @@
   <link rel="manifest" href="/assets/brand/site.webmanifest">
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="/token-cost-pulse/series.css">
+  <link rel="stylesheet" href="/assets/navigation.css">
+  <script src="/assets/navigation.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
-  <header class="site-header">
-    <div class="frame">
-      <a class="wordmark" href="/">Biotech<span>Vision</span></a>
-      <nav aria-label="Primary">
+  <header class="bv-header">
+    <div class="bv-header-inner">
+      <a class="bv-wordmark" href="/">Biotech<span>Vision</span></a>
+      <button type="button" class="bv-menu" aria-controls="bv-primary" aria-expanded="false" hidden>Menu</button>
+      <nav class="bv-primary" id="bv-primary" aria-label="Primary">
         <a href="/">Home</a>
         <a href="/about.html">About</a>
         <a href="/services.html">Services</a>
         <a href="/reports/">Reports</a>
         <a href="/research/">Research</a>
         <a href="/token-cost-pulse/" aria-current="page">Token Cost Pulse</a>
-        <a href="/contact.html" class="contact-link">Contact</a>
+        <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/contact.html">Contact</a>
       </nav>
     </div>
   </header>
   <main id="content" class="frame pulse" tabindex="-1">
+    <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Token Cost Pulse</li></ol></nav>
 <div class="pulse-article">
 <p class="pulse-tag">BiotechVision · Research series</p>
 <h1>Token Cost Pulse</h1>
