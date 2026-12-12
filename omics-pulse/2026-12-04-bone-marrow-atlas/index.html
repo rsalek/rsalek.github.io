@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How a Bone Marrow Atlas Changed the Search for B Cells | BiotechVision</title>
+  <meta name="description" content="A map of more than 1.5 million cells helped researchers grow B-cell precursors. The cells that grew alongside them may explain why so few progressed further.">
+  <meta name="theme-color" content="#fcfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2d2231" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://biotechvision.co.uk/omics-pulse/2026-12-04-bone-marrow-atlas/">
+  <link rel="icon" href="/assets/brand/biotechvision-icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="shortcut icon" href="/assets/brand/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
+  <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/token-cost-pulse/series.css">
+  <link rel="stylesheet" href="/omics-pulse/series.css">
+  <link rel="stylesheet" href="/assets/navigation.css">
+  <script src="/assets/navigation.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="bv-header">
+    <div class="bv-header-inner">
+      <a class="bv-wordmark" href="/">Biotech<span>Vision</span></a>
+      <button type="button" class="bv-menu" aria-controls="bv-primary" aria-expanded="false" hidden>Menu</button>
+      <nav class="bv-primary" id="bv-primary" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/omics-pulse/" aria-current="location">Omics Pulse</a>
+        <a href="/el-nino/">El Niño</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="frame pulse omics" tabindex="-1">
+    <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/omics-pulse/">Omics Pulse</a></li><li aria-current="page">Edition</li></ol></nav>
+<article class="pulse-article om-edition" data-reading-minutes="5">
+<p class="pulse-tag">Omics Pulse · <time datetime="2026-12-04">4 December 2026</time> · Multi-omics</p><h1>How a Bone Marrow Atlas Changed the Search for B Cells</h1>
+<p class="pulse-byline">5 min read</p>
+<p class="pulse-deck">A map of more than 1.5 million cells helped researchers grow B-cell precursors. The cells that grew alongside them may explain why so few progressed further.</p>
+<figure class="pulse-illustration om-cover"><img width="1200" height="600" src="/omics-pulse/illustrations/2026-12-04-marrow.svg" alt="A highlighted B-cell branch in the marrow atlas corresponds to a precursor among several cell types in culture. Schematic, not to scale."><figcaption>Amber marks the developing B-cell lineage. Cell counts are illustrative.</figcaption></figure>
+<p id="marrow">On day 29, roughly one in every hundred immune cells in one stem-cell culture was a B-cell precursor. The denominator matters. The researchers were counting precursors among CD45-positive immune cells grown with supporting cells. They were not measuring how many starting stem cells had become mature B cells. <a href="#ref1">[1]</a></p>
+<p>That small population gave the team a useful comparison. Where did the cells follow the developmental path seen in human bone marrow, and where did they depart from it?</p>
+<h2>What the marrow map changed</h2>
+<p>Vilarrasa-Blasi and colleagues mapped gene expression and chromatin accessibility across more than 1.5 million human bone marrow cells. Gene expression tells us which RNA molecules were present. Chromatin accessibility indicates which stretches of DNA were open to regulatory proteins. The atlas included both developing immune cells and the stromal cells that help sustain them.</p>
+<p>Before and after birth, cells passed through broadly similar stages on the way to becoming B cells. Yet prenatal precursors divided more actively and showed different signals from their surroundings. A cell could therefore resemble an adult precursor by one set of markers while responding to a different environment.</p>
+<p>The team used the atlas to interpret cells grown from human induced pluripotent stem cells. They detected low expression of a receptor called FLT3 in early progenitors and revised the culture conditions to support those cells. They also developed a way to generate precursors without a supporting layer of feeder cells. The one-in-a-hundred figure comes from the earlier feeder comparison, not the feeder-free system.</p>
+<p>The cultures also contained cells from other lineages. Some expressed genes for signals that can inhibit B-cell development. That offers a possible explanation for the low yield of immature B cells. It leaves open whether those signals caused the bottleneck, and whether the resulting cells could mount an effective immune response.</p>
+<h2 id="step">Which parts of a tissue map were measured?</h2>
+<p>Imagine a pathologist spots a small cluster of unusual cells at a tissue boundary. The slide shows their location, but the molecular panel measured only a few genes. Could another dataset tell us which proteins to look for there?</p>
+<p>Hu and colleagues’ STEP model combines tissue images, spatial RNA measurements and single-cell reference data. In one example the team combined six low-resolution spatial sections with other data to reconstruct a three-dimensional brain atlas. In another, they estimated broader gene and protein profiles from a targeted panel. <a href="#ref2">[2]</a></p>
+<p>A smooth map can hide the difference between an observation and an estimate. If the reference lacks the unusual cells, the model may assign them the profile of a more familiar neighbour. I would reserve a set of independently measured proteins for testing and check the error specifically at boundaries and in rare cells. A good average across the slide could miss exactly the region that prompted the question.</p>
+<h2 id="genome">The choice of reference changes the answer</h2>
+<p>A similar problem arises when researchers infer which genetic variants sit together on the same chromosome. This process, called phasing, helps them estimate variants missing from a genotyping panel. An error can put a stretch of variants on the wrong inherited copy.</p>
+<p>Lalli and colleagues built a recombination map and a reference panel using 3,202 people from the 1000 Genomes Project. Compared with GRCh38, alignment to the more complete T2T-CHM13 genome reduced genotyping errors by 38% and phasing switch errors by 16% in their comparisons. The gains were particularly marked on the X chromosome. These are relative reductions in two different errors. Neither measures the proportion of patients who received a diagnosis. <a href="#ref3">[3]</a></p>
+<p>A diverse panel still uses a single reference sequence here. A laboratory considering a change would need to check how its own difficult variants and previously reported coordinates translate between builds.</p>
+<h2 id="liver">When two molecular signals agree</h2>
+<p>Wijaya and colleagues studied ten drugs associated with liver injury in HepG2 cells. They measured RNA and metabolites at six and 24 hours across a range of concentrations. They then looked for groups of transcripts and metabolites that changed together. <a href="#ref4">[4]</a></p>
+<p>A molecular point of departure estimates where a response begins to depart from its baseline. The team could compare those signals with functional measurements, including mitochondrial respiration. That makes a proposed mechanism easier to examine. It still leaves a considerable distance between a concentration in a cell line and an individual patient’s risk of liver injury. Only two compounds went through the cross-site comparison.</p>
+<h2 id="space">Where should the next experiment start?</h2>
+<p>Lee and colleagues asked whether genes whose activity varies across tissue are enriched for inherited contributions to disease. Their method, Spacelink, examines variation across whole tissues and within cell types. That distinction matters when one region contains more of a particular cell type than another. <a href="#ref5">[5]</a></p>
+<p>Across three human tissues and 113 complex traits, the spatially variable gene sets carried more information about inherited risk than the comparison programmes. The result gives researchers a reason to investigate a region or group of genes. It cannot identify which individual gene causes disease or whether changing its activity would help a patient.</p>
+<section class="om-comparison" aria-labelledby="omics-comparison">
+<h2 id="omics-comparison">Five studies at a glance</h2>
+<p class="om-table-hint">Scroll across the table to see all three columns. With a keyboard, focus the table region and use the arrow keys.</p>
+<div class="om-table-wrap" role="region" aria-label="Evidence comparison table" tabindex="0">
+<table><caption>Each study tests a different link between a molecular observation and its interpretation.</caption><thead><tr><th scope="col">Study</th><th scope="col">What was assessed</th><th scope="col">What remains unproven</th></tr></thead><tbody><tr><th scope="row"><a href="#marrow">Marrow atlas</a></th><td>Single-cell RNA and chromatin profiles, then cell cultures</td><td>Reliable production of functional B cells</td></tr><tr><th scope="row"><a href="#step">STEP</a></th><td>Spatial RNA, tissue images and reference assays</td><td>Accuracy in unmeasured regions with rare cell states</td></tr><tr><th scope="row"><a href="#genome">T2T-CHM13</a></th><td>Genotyping and phasing errors across genome builds</td><td>Performance in a local clinical pipeline</td></tr><tr><th scope="row"><a href="#liver">Liver injury</a></th><td>RNA and metabolites in HepG2 cells exposed to ten drugs</td><td>Prediction of injury in patients</td></tr><tr><th scope="row"><a href="#space">Spacelink</a></th><td>Spatial expression and genetic enrichment across 113 traits</td><td>Which genes have a causal role</td></tr></tbody></table></div></section>
+<h2>What would convince me?</h2>
+<p>For the marrow study, I’d want to see the number of functional B cells recovered per starting stem cell across independent cell lines and laboratories. A higher percentage of precursors could simply mean fewer competing cells survived. Reporting absolute numbers alongside proportions would distinguish those possibilities.</p>
+<p>That is what makes the marrow atlas worth returning to. It changed an experiment and gave the researchers a way to recognise where development stalled. The next test is whether the cells can finish the journey and do the job expected of them.</p>
+<h2>Scientific references</h2><p class="meta">Reporting window: 27 November–4 December 2026. Five peer-reviewed studies. No preprints selected.</p><ol class="reference-list"><li id="ref1">Vilarrasa-Blasi R et al. <a href="https://doi.org/10.1038/s41588-026-02836-z">Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis</a>. <em>Nature Genetics</em>, 2 December 2026.</li><li id="ref2">Hu Z et al. <a href="https://doi.org/10.1038/s41588-026-02846-x">Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP</a>. <em>Nature Genetics</em>, 2 December 2026.</li><li id="ref3">Lalli JL et al. <a href="https://doi.org/10.1038/s41588-026-02860-z">A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation</a>. <em>Nature Genetics</em>, 3 December 2026.</li><li id="ref4">Wijaya L et al. <a href="https://doi.org/10.1007/s00204-026-04652-0">Multi-omics data integration supports mechanism-based hazard characterization for drug-induced liver injury</a>. <em>Archives of Toxicology</em>, 2 December 2026.</li><li id="ref5">Lee H et al. <a href="https://doi.org/10.1038/s41467-026-79696-y">Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics</a>. <em>Nature Communications</em>, 2 December 2026.</li></ol>
+<!-- pulse:endmatter -->
+<nav class="pulse-editions" aria-label="Edition navigation">
+<a href="/omics-pulse/#archive">Omics Pulse archive</a>
+<a rel="next" href="/omics-pulse/2026-12-11-whole-genome-sequencing-aml/">Next edition →</a>
+</nav>
+</article>
+  </main>
+<footer class="bv-footer">
+    <div><strong>© 2026 BiotechVision</strong><a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a></div>
+    <nav aria-label="Footer"><a href="/reports/">Reports</a><a href="/research/">Research</a><a href="/token-cost-pulse/">Token Cost Pulse</a><a href="/omics-pulse/">Omics Pulse</a><a href="/el-nino/">El Niño</a><a href="/contact.html">Contact</a><a href="/privacy.html#analytics">Privacy and analytics</a></nav>
+  </footer>
+<script src="/assets/analytics.js" defer></script>
+</body></html>

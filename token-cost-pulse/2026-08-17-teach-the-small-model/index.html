@@ -44,7 +44,7 @@
 <article class="pulse-article">
 <p class="pulse-tag">Token Cost Pulse · <time datetime="2026-08-17">17 August 2026</time> · Adaptive routing</p>
 <h1>Teach the Small Model What It Misses</h1>
-<p class="pulse-byline">By <a href="/about.html">Reza Salek</a> · 2 min read</p>
+<p class="pulse-byline">2 min read</p>
 <p class="pulse-deck">MERA uses repeated failures to teach a small model, then checks its work before relying on it.</p>
 <figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-2026-08-17-teach-the-small-model.svg" width="504" height="252" alt="A failed small-model attempt becomes a checked teaching example. A verifier checks the next attempt and sends failed cases to a stronger model."></figure>
 <h2>What changed</h2><p>The <a href="https://arxiv.org/html/2608.10333v1">MERA preprint</a> takes a different approach to routing: it uses failed runs to improve the cheaper model, rather than asking a router to work around a fixed set of weaknesses. A larger model generates examples that can be checked by running them. The team uses those examples to update the smaller model and retains a verifier that sends failed attempts to the larger model.</p>

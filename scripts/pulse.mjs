@@ -28,7 +28,7 @@ function edition(card, series) {
   if (!href?.startsWith('/' + series + '/') || !/^\/[\w-]+\/[\w-]+\/$/.test(href)) throw Error('Invalid edition link ' + href);
   const path = href.slice(1) + 'index.html';
   const html = read(path);
-  const article = html.match(/<article class="pulse-article[^"]*">[\s\S]*?<\/article>/)?.[0];
+  const article = html.match(/<article class="pulse-article[^"]*"[^>]*>[\s\S]*?<\/article>/)?.[0];
   const metadata = article?.match(tag)?.[1];
   const date = metadata?.match(time)?.[1];
   if (!date || !href.includes('/' + date) || card.match(time)?.[1] !== date) throw Error('Check date in ' + path);
@@ -51,14 +51,15 @@ function render(issue, previous, next, series, name) {
     .replace('</article>', '').trimEnd();
   const prose = body.split('</h1>')[1].split(/<h2[^>]*>(?:Scientific references|Sources)<\/h2>/)[0];
   const words = prose.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).length;
-  const minutes = Math.max(1, Math.ceil(words / 200));
-  const byline = `<p class="pulse-byline">By <a href="/about.html">Reza Salek</a> · ${minutes} min read</p>`;
+  const editorialTime = body.match(/^<article [^>]*data-reading-minutes="([1-9]\d*)"/);
+  const minutes = editorialTime ? Number(editorialTime[1]) : Math.max(1, Math.ceil(words / 200));
+  const readingTime = `<p class="pulse-byline">${minutes} min read</p>`;
   const links = [
     previous && `<a rel="prev" href="${previous.href}">← Previous edition</a>`,
     `<a href="/${series}/#archive">${name} archive</a>`,
     next && `<a rel="next" href="${next.href}">Next edition →</a>`
   ].filter(Boolean);
-  const content = body.replace(/<\/h1>\s*/, `</h1>\n${byline}\n`);
+  const content = body.replace(/<\/h1>\s*/, `</h1>\n${readingTime}\n`);
   return `${content}
 <!-- pulse:endmatter -->
 ${sources(body)}<nav class="pulse-editions" aria-label="Edition navigation">

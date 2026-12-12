@@ -44,7 +44,7 @@
 <article class="pulse-article">
 <p class="pulse-tag">Token Cost Pulse · <time datetime="2026-08-10">10 August 2026</time> · Agent scheduling</p>
 <h1>Share the GPU While the Agent Waits</h1>
-<p class="pulse-byline">By <a href="/about.html">Reza Salek</a> · 2 min read</p>
+<p class="pulse-byline">2 min read</p>
 <p class="pulse-deck">An agent can be busy while its GPU sits idle. Agora tests what happens when other agents use that spare capacity.</p>
 <figure class="pulse-illustration"><img src="/token-cost-pulse/illustrations/pulse-studio-2026-08-10-share-the-gpu.svg" width="504" height="252" alt="Two GPU timelines compare unused gaps on dedicated GPUs with shared GPU slots used by the other agent while a tool runs."></figure>
 <h2>What changed</h2><p>The researchers behind <a href="https://arxiv.org/html/2608.04458v1">Architectural Implications of Agentic AI Workflows</a> studied how agents alternate between model calls, tools and coordination. They used those observations to build Agora, a prototype that can move inactive agent state to host memory and bring it back before the next model call. That lets other agents use the GPU while the first one is waiting on a tool.</p>
