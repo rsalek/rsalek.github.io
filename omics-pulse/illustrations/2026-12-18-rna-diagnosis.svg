@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<title id="title">RNA can point to the next test</title><desc id="desc">A DNA finding and an abnormal RNA splice pattern converge at a review step, where clinicians assess them alongside the patient’s phenotype and family evidence. This is a schematic, not a plot.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#211a2b"/><stop offset="1" stop-color="#462945"/></linearGradient></defs>
+<rect width="1200" height="600" fill="url(#bg)"/><rect x="37" y="34" width="1126" height="530" rx="23" fill="none" stroke="#a881a3" stroke-opacity=".6" stroke-width="2"/>
+<text x="78" y="100" fill="#e3bcd6" font-family="Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="4">OMICS PULSE</text>
+<g font-family="Georgia,serif" fill="#fdf3e9" font-size="48"><text x="78" y="206">DNA finding</text><text x="78" y="382">RNA outlier</text></g>
+<g fill="none" stroke-linecap="round"><path d="M420 190h58m33 0h58m33 0h56" stroke="#d7b4d0" stroke-width="14"/><path d="M420 356h52m138 0h52" stroke="#d7b4d0" stroke-width="14"/><path d="M473 356q69-103 138 0" stroke="#f3c69d" stroke-width="7"/><path d="M669 190c92 0 74 82 133 82m-133 84c93 0 74-84 133-84" stroke="#c5a5c4" stroke-width="5"/><path d="M789 258l17 14-17 14" stroke="#c5a5c4" stroke-width="5"/></g>
+<rect x="825" y="202" width="289" height="140" rx="22" fill="#37283d" stroke="#f3c69d" stroke-width="3"/><text x="969" y="294" text-anchor="middle" fill="#f3c69d" font-family="Georgia,serif" font-size="58">Review</text>
+<text x="600" y="505" text-anchor="middle" fill="#fdf3e9" font-family="Georgia,serif" font-size="45">RNA can point to the next test.</text></svg>
