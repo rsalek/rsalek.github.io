@@ -18,3 +18,7 @@ node scripts/sync-navigation.mjs --book ../book --reports ../reports --research 
 ```
 
 Review changes in all affected repositories together. The series script writes the same dated link list in both libraries for previous and next edition links.
+
+The Pulse script also refreshes the main sitemap. For standalone page changes, run `node scripts/sitemap.mjs` and commit the generated XML. Run `node scripts/sitemap.mjs --check` to verify it.
+
+The root sitemap is an index for the main site and the separately published Reports and Research sitemaps. The two project sitemaps should be live before publishing the index.

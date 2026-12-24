@@ -105,3 +105,5 @@ for (const [path, html] of updates) {
     process.exitCode = 1;
   } else writeFileSync(new URL(path, root), html);
 }
+
+await import("./sitemap.mjs");
