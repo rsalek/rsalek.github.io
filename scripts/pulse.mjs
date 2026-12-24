@@ -74,8 +74,10 @@ for (const [series, name] of [['token-cost-pulse','Token Cost Pulse'], ['omics-p
   const pattern = /<article class="pulse-card[^"]*">[\s\S]*?<\/article>/g;
   const issues = [...html.matchAll(pattern)].map(([card]) => edition(card, series));
   if (!issues.length) throw Error('Empty archive ' + path);
+  if (new Set(issues.map(issue => issue.href)).size !== issues.length) throw Error('Duplicate edition in ' + path);
   for (const [i, issue] of issues.entries()) {
-    if (i && issue.date >= issues[i-1].date) throw Error('Order newest first in ' + path);
+    // Co-dated companion editions retain their explicit archive order.
+    if (i && issue.date > issues[i-1].date) throw Error('Order newest first in ' + path);
     const article = render(issue, issues[i+1], issues[i-1], series, name);
     if (article !== issue.article) updates.set(issue.path, issue.html.replace(issue.article, () => article));
   }
