@@ -14,13 +14,17 @@ const links = [
   ["/el-nino/", "El Niño"],
   ["/contact.html", "Contact"],
 ];
+const primaryLinks = [
+  ...links.filter(([href]) => !["/about.html", "/el-nino/", "/contact.html"].includes(href)),
+  ...links.filter(([href]) => ["/about.html", "/contact.html"].includes(href)),
+];
 const assets = '  <link rel="stylesheet" href="/assets/navigation.css">\n  <script src="/assets/navigation.js" defer></script>\n';
 const headerPattern = /  <header class="(?:site-header|bv-header)">[\s\S]*?  <\/header>/;
 const breadcrumbPattern = /\n    <nav class="bv-breadcrumb" aria-label="Breadcrumb">[\s\S]*?<\/nav>/;
 const backPattern = /\n<p><a href="\/(?:token-cost-pulse|omics-pulse)\/">← (?:Token Cost Pulse|Omics Pulse)<\/a><\/p>/;
 
 function header(route, section) {
-  const anchors = links.map(([href, label]) => {
+  const anchors = primaryLinks.map(([href, label]) => {
     const current = href === route ? ' aria-current="page"' : href === section ? ' aria-current="location"' : "";
     return `        <a href="${href}"${current}>${label}</a>`;
   }).join("\n");
