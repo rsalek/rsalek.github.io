@@ -64,14 +64,5 @@ ${archive}
 </div>
   </main>`);
 save(join(site,"el-nino/index.html"),html);
-const latest = [{...editions[0],series}];
-for (const [slug,name] of [["token-cost-pulse","Token Cost Pulse"],["omics-pulse","Omics Pulse"]]) {
-  const card = read(join(site,slug,"index.html")).match(/<article class="pulse-card[\s\S]*?<\/article>/)[0];
-  const [,href,title] = card.match(/<h3><a href="([^"]+)">([\s\S]*?)<\/a>/);
-  latest.push({series:name,date:card.match(/datetime="([^"]+)"/)[1],href,title});
-}
-const cards = latest.sort((a,b) => b.date.localeCompare(a.date)).map(item =>
-  `        <article><p>${item.series}</p><time datetime="${item.date}">${format(item.date)}</time><h3><a href="${item.href}">${item.title}</a></h3></article>`).join("\n");
-const home = join(site,"index.html");
-save(home,read(home).replace(/<!-- latest:start -->[\s\S]*?<!-- latest:end -->/, `<!-- latest:start -->\n${cards}\n      <!-- latest:end -->`));
+await import("./homepage.mjs");
 console.log(editions.length, "El Niño editions in", months.size, "months");
