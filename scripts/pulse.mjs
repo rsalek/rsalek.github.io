@@ -108,4 +108,5 @@ for (const [path, html] of updates) {
   } else writeFileSync(new URL(path, root), html);
 }
 
+await import("./homepage.mjs");
 await import("./sitemap.mjs");

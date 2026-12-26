@@ -14,4 +14,4 @@
 
 ## Archive and release checks
 - Group issues by original issue month with native HTML `details`/`summary`. Newest month and newest issues first. Only the latest month opens by default. Update the month count.
-- Before hand-off, verify source links, image URLs, alt text, matching cover/card, desktop and narrow layouts, archive order/count and keyboard toggling. If an authorised change is published, repeat those checks on the live URLs and record the commit. Keep unrelated editions untouched.
+- Before hand-off, verify source links, image URLs, alt text, matching cover/card, desktop and narrow layouts, archive order/count and keyboard toggling. Run `node scripts/homepage.mjs --check` after generation so the newest published issue is also featured on the homepage. If an authorised change is published, repeat those checks on the live URLs and record the commit. Keep unrelated editions untouched.
